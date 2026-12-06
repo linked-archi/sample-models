@@ -10,7 +10,7 @@ The Open Group acknowledges BiZZdesign BV and Novay, and their predecessors Tele
 Telematica Research Center, for the previous work on which the case study builds.
 
 The changes Linked.Archi made to the model are listed in
-[CHANGES.md](https://gitlab.com/linked-archi/examples/archisurance/models/archimate/-/blob/main/CHANGES.md). The
+[CHANGES.md](CHANGES.md). The
 BPMN processes, PlantUML diagrams, LeanIX workspace and Backstage catalog were added by Linked.Archi. The
 adaptation is licensed under the Creative Commons Attribution-ShareAlike 4.0 International licence
 (<https://creativecommons.org/licenses/by-sa/4.0/>), as section 4(b) of CC BY-SA 3.0 permits.

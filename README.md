@@ -21,8 +21,7 @@ from: the source diagrams, `diagram-index.yaml`, which collects a model's diagra
 ## Several languages, one graph
 
 Two case studies, each a graph that joins models in several languages: every source converted to RDF in a
-named graph of its own, linked to the others. Their sources and the pipelines that join them are in
-[linked-archi/examples](https://gitlab.com/linked-archi/examples) on GitLab.
+named graph of its own, linked to the others. Each folder's README says what its graph was made from.
 
 | Model | Languages | RDF | Base IRI | Licence |
 | --- | --- | --- | --- | --- |

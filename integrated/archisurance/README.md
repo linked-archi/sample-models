@@ -12,12 +12,32 @@ describes. ArchiSurance is a fictitious insurer.
 | Upstream | `upstream/ArchiSurance-3.1-revised.exchange.xml`, The Open Group's Exchange Format file, unmodified (SHA-256 `b28d410d…637b741`) |
 | Languages | ArchiMate 3.1, BPMN 2.0, UML (PlantUML), LeanIX, Backstage |
 | Base IRI | `https://linked.archi/examples/archisurance/` |
-| Made from | The sources and the pipeline that joins them, in [linked-archi/examples/archisurance](https://gitlab.com/linked-archi/examples/archisurance) on GitLab: the ArchiMate Exchange Format model, BPMN 2.0 processes, PlantUML diagrams, a LeanIX workspace export and Backstage catalog descriptors |
+| Made from | The ArchiMate Exchange Format model `archisurance.xml`, converted with `type-mapping-archimate.yml` ([below](#the-archimate-part)); BPMN 2.0 processes, PlantUML diagrams, a LeanIX workspace export and Backstage catalog descriptors, which are not in this repository |
 | Licence | [CC BY-SA 4.0](LICENSE.md), adapted from The Open Group's *ArchiSurance Case Study* v3.1 (CC BY-SA 3.0): see [NOTICE.md](NOTICE.md) |
 
-The graph also records its provenance: the source commits and files each named graph was converted from.
+The graph also records its provenance: the source file each part was converted from and the converter that did
+it, and for the BPMN, PlantUML, LeanIX and Backstage parts the commit their sources were read at.
 
 `archisurance.xml` is the Linked.Archi edition of the case study's model: The Open Group's Exchange Format file,
 the one in `upstream/`, with an `@id` property on every named element, which gives it a global identifier, and the fixes listed in
-[CHANGES.md](https://gitlab.com/linked-archi/examples/archisurance/models/archimate/-/blob/main/CHANGES.md). Any
-tool that imports the Exchange Format shows these as ordinary properties.
+[CHANGES.md](CHANGES.md). Any tool that imports the Exchange Format shows these as ordinary properties.
+
+## The ArchiMate part
+
+Converted again on 2026-12-05 by the Linked.Archi ArchiMate converter (`archimate2linkedarchi` 1.3.0-SNAPSHOT, the
+converters at commit `eeeed25`), which writes the exchange file's notes as notes and its references to views as
+references, with their text:
+
+```bash
+java -jar archimate2linkedarchi.jar convert --input archisurance.xml --output archimate.trig:TRIG \
+  --base https://linked.archi/examples/archisurance/ --model-id archisurance \
+  --type-mapping type-mapping-archimate.yml --ns-global-id https://linked.archi/examples/archisurance/id/ \
+  --archi-base-url https://pubs.opengroup.org/architecture/case-study-models/archisurance-html/ \
+  --ns-vocab 'https://linked.archi/examples/archisurance/vocab#' --emit-direct-rel-triples
+```
+
+Its four graphs, `model/archisurance/graph/model`, `…/provenance`, `…/semantic` and `…/views`, are those of
+`archisurance.trig`. Its SHACL report, against linked-archi-meta's ArchiMate 3.2 shapes with the ArchiMate 3.2
+ontology and viewpoints, is `graph/validation/archimate`. The BPMN, PlantUML, LeanIX and Backstage parts, the
+Backstage ownership derived from them (`graph/enrichment`) and the cross-model report are those of the earlier
+conversion.

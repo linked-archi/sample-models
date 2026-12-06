@@ -1,0 +1,30 @@
+# Type mapping for the ArchiSurance Linked.Archi edition.
+#
+# Types need no mapping: xsi:type -> am:{Type} (relationships lose the "Relationship" suffix).
+# This file only does what the model's properties need:
+#   - binds the `arch:` prefix used by the property key `arch:architectureState`
+#   - declares that key an object property, so `arch:Target` becomes an IRI, not a string
+# and names the shortcut predicates used with --emit-direct-rel-triples.
+#
+# The `@id` property needs no entry: it is reserved, and with --ns-global-id it is emitted as
+# owl:sameAs <ns-global-id + value>.
+
+namespaces:
+  am: https://meta.linked.archi/archimate3/onto#
+  arch: https://meta.linked.archi/core#
+
+object-properties:
+  - arch:architectureState
+
+predicates:
+  Serving:        https://meta.linked.archi/archimate3/onto#serves
+  Composition:    https://meta.linked.archi/archimate3/onto#composedOf
+  Aggregation:    https://meta.linked.archi/archimate3/onto#aggregates
+  Realization:    https://meta.linked.archi/archimate3/onto#realizes
+  Assignment:     https://meta.linked.archi/archimate3/onto#assignedTo
+  Triggering:     https://meta.linked.archi/archimate3/onto#triggers
+  Flow:           https://meta.linked.archi/archimate3/onto#flowsTo
+  Access:         https://meta.linked.archi/archimate3/onto#accesses
+  Association:    https://meta.linked.archi/archimate3/onto#associatedWith
+  Influence:      https://meta.linked.archi/archimate3/onto#influences
+  Specialization: https://meta.linked.archi/archimate3/onto#specializes
