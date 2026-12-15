@@ -5368,8 +5368,7 @@
 		<http://purl.org/dc/terms/description> "Fact sheet types in scope: BusinessCapability, Organization, Application, DataObject, Interface, ITComponent, Provider, Initiative, Objective" .
 	<https://linked.archi/examples/archisurance/provenance/run/3a2a2bf1> <http://www.w3.org/ns/prov#used> <https://linked.archi/examples/archisurance/provenance/source/2ed320f74259/workspace-factsheet-index-yaml> .
 	<https://linked.archi/examples/archisurance/leanix/archisurance/graph/model> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://linked.archi/examples/archisurance/provenance/source/2ed320f74259/workspace-factsheet-index-yaml> .
-	<https://linked.archi/examples/archisurance/provenance/source/2ed320f74259/workspace-factsheet-index-yaml> <http://www.w3.org/ns/prov#wasAttributedTo> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> ;
-		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/2ed320f74259> ;
+	<https://linked.archi/examples/archisurance/provenance/source/2ed320f74259/workspace-factsheet-index-yaml> <http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/2ed320f74259> ;
 		<http://purl.org/dc/terms/identifier> "2ed320f74259045be366fef88893c751e32565b3" ;
 		<https://schema.org/name> "workspace/factsheet-index.yaml" ;
 		a <http://www.w3.org/ns/prov#Entity> .
@@ -5383,12 +5382,7 @@
 	<https://linked.archi/examples/archisurance/leanix/archisurance> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://linked.archi/examples/archisurance/provenance/source/2ed320f74259/workspace-archisurance-factsheets-json> ;
 		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/run/3a2a2bf1> .
 	<https://linked.archi/examples/archisurance/provenance/run/3a2a2bf1> <http://www.w3.org/ns/prov#used> <https://linked.archi/examples/archisurance/provenance/source/2ed320f74259/workspace-archisurance-factsheets-json> .
-	<https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> <https://schema.org/email> "k@apptik.io" ;
-		<https://schema.org/name> "Kalin Maldzhanski" ;
-		a <http://www.w3.org/ns/prov#Person> .
-	<https://linked.archi/examples/archisurance/provenance/source/2ed320f74259/workspace-archisurance-factsheets-json> <http://www.w3.org/ns/prov#wasAttributedTo> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> .
-	<https://linked.archi/examples/archisurance/provenance/commit/2ed320f74259> <http://www.w3.org/ns/prov#wasAssociatedWith> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> ;
-		<http://www.w3.org/ns/prov#endedAtTime> "2026-09-24T18:51:23+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+	<https://linked.archi/examples/archisurance/provenance/commit/2ed320f74259> <http://www.w3.org/ns/prov#endedAtTime> "2026-09-24T18:51:23+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
 		<http://purl.org/dc/terms/identifier> "2ed320f74259045be366fef88893c751e32565b3" ;
 		a <http://www.w3.org/ns/prov#Activity> .
 	<https://linked.archi/examples/archisurance/provenance/source/2ed320f74259/workspace-archisurance-factsheets-json> <http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/2ed320f74259> ;
@@ -12058,8 +12052,7 @@
 		<http://purl.org/dc/terms/title> "Claim submission via the MyArchiSurance app" .
 	<https://linked.archi/examples/archisurance/provenance/run/33058f52> <http://www.w3.org/ns/prov#used> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> .
 	<https://linked.archi/examples/archisurance/plantuml/claims/graph/model> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> .
-	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> <http://www.w3.org/ns/prov#wasAttributedTo> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> ;
-		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> ;
+	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> <http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> ;
 		<http://purl.org/dc/terms/identifier> "89100c4ae679fe93fc2d2cd92547ee9c1265ed07" ;
 		<https://schema.org/name> "diagrams/diagram-index.yaml" ;
 		a <http://www.w3.org/ns/prov#Entity> .
@@ -12077,12 +12070,7 @@
 	<https://linked.archi/examples/archisurance/plantuml/claims/view/claim-submission-mobile> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-claims-claim-submission-mobile-puml> ;
 		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/run/33058f52> .
 	<https://linked.archi/examples/archisurance/provenance/run/33058f52> <http://www.w3.org/ns/prov#used> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-claims-claim-submission-mobile-puml> .
-	<https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> <https://schema.org/email> "k@apptik.io" ;
-		<https://schema.org/name> "Kalin Maldzhanski" ;
-		a <http://www.w3.org/ns/prov#Person> .
-	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-claims-claim-submission-mobile-puml> <http://www.w3.org/ns/prov#wasAttributedTo> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> .
-	<https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> <http://www.w3.org/ns/prov#wasAssociatedWith> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> ;
-		<http://www.w3.org/ns/prov#endedAtTime> "2026-09-24T16:37:01+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+	<https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> <http://www.w3.org/ns/prov#endedAtTime> "2026-09-24T16:37:01+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
 		<http://purl.org/dc/terms/identifier> "89100c4ae679fe93fc2d2cd92547ee9c1265ed07" ;
 		a <http://www.w3.org/ns/prov#Activity> .
 	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-claims-claim-submission-mobile-puml> <http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> ;
@@ -12467,8 +12455,7 @@
 		<http://purl.org/dc/terms/title> "IoT telemetry to actuarial analysis" .
 	<https://linked.archi/examples/archisurance/provenance/run/33058f52> <http://www.w3.org/ns/prov#used> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> .
 	<https://linked.archi/examples/archisurance/plantuml/data-platform/graph/model> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> .
-	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> <http://www.w3.org/ns/prov#wasAttributedTo> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> ;
-		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> ;
+	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> <http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> ;
 		<http://purl.org/dc/terms/identifier> "89100c4ae679fe93fc2d2cd92547ee9c1265ed07" ;
 		<https://schema.org/name> "diagrams/diagram-index.yaml" ;
 		a <http://www.w3.org/ns/prov#Entity> .
@@ -12486,12 +12473,7 @@
 	<https://linked.archi/examples/archisurance/plantuml/data-platform/view/iot-telemetry> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-data-platform-iot-telemetry-puml> ;
 		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/run/33058f52> .
 	<https://linked.archi/examples/archisurance/provenance/run/33058f52> <http://www.w3.org/ns/prov#used> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-data-platform-iot-telemetry-puml> .
-	<https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> <https://schema.org/email> "k@apptik.io" ;
-		<https://schema.org/name> "Kalin Maldzhanski" ;
-		a <http://www.w3.org/ns/prov#Person> .
-	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-data-platform-iot-telemetry-puml> <http://www.w3.org/ns/prov#wasAttributedTo> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> .
-	<https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> <http://www.w3.org/ns/prov#wasAssociatedWith> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> ;
-		<http://www.w3.org/ns/prov#endedAtTime> "2026-09-24T16:37:01+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+	<https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> <http://www.w3.org/ns/prov#endedAtTime> "2026-09-24T16:37:01+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
 		<http://purl.org/dc/terms/identifier> "89100c4ae679fe93fc2d2cd92547ee9c1265ed07" ;
 		a <http://www.w3.org/ns/prov#Activity> .
 	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-data-platform-iot-telemetry-puml> <http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> ;
@@ -12800,8 +12782,7 @@
 	<https://linked.archi/examples/archisurance/plantuml/application-landscape/view/application-communication-target> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-landscape-application-communication-target-puml> ;
 		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/run/33058f52> .
 	<https://linked.archi/examples/archisurance/provenance/run/33058f52> <http://www.w3.org/ns/prov#used> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-landscape-application-communication-target-puml> .
-	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-landscape-application-communication-target-puml> <http://www.w3.org/ns/prov#wasAttributedTo> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> ;
-		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> ;
+	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-landscape-application-communication-target-puml> <http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> ;
 		<http://purl.org/dc/terms/identifier> "89100c4ae679fe93fc2d2cd92547ee9c1265ed07" ;
 		<https://schema.org/name> "diagrams/landscape/application-communication-target.puml" ;
 		a <http://www.w3.org/ns/prov#Entity> .
@@ -12814,8 +12795,7 @@
 		<http://purl.org/dc/terms/title> "Application communication (baseline)" .
 	<https://linked.archi/examples/archisurance/provenance/run/33058f52> <http://www.w3.org/ns/prov#used> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> .
 	<https://linked.archi/examples/archisurance/plantuml/application-landscape/graph/model> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> .
-	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> <http://www.w3.org/ns/prov#wasAttributedTo> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> ;
-		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> ;
+	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> <http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> ;
 		<http://purl.org/dc/terms/identifier> "89100c4ae679fe93fc2d2cd92547ee9c1265ed07" ;
 		<https://schema.org/name> "diagrams/diagram-index.yaml" ;
 		a <http://www.w3.org/ns/prov#Entity> .
@@ -12833,12 +12813,7 @@
 	<https://linked.archi/examples/archisurance/plantuml/application-landscape/view/application-communication-baseline> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-landscape-application-communication-baseline-puml> ;
 		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/run/33058f52> .
 	<https://linked.archi/examples/archisurance/provenance/run/33058f52> <http://www.w3.org/ns/prov#used> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-landscape-application-communication-baseline-puml> .
-	<https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> <https://schema.org/email> "k@apptik.io" ;
-		<https://schema.org/name> "Kalin Maldzhanski" ;
-		a <http://www.w3.org/ns/prov#Person> .
-	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-landscape-application-communication-baseline-puml> <http://www.w3.org/ns/prov#wasAttributedTo> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> .
-	<https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> <http://www.w3.org/ns/prov#wasAssociatedWith> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> ;
-		<http://www.w3.org/ns/prov#endedAtTime> "2026-09-24T16:37:01+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+	<https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> <http://www.w3.org/ns/prov#endedAtTime> "2026-09-24T16:37:01+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
 		<http://purl.org/dc/terms/identifier> "89100c4ae679fe93fc2d2cd92547ee9c1265ed07" ;
 		a <http://www.w3.org/ns/prov#Activity> .
 	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-landscape-application-communication-baseline-puml> <http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> ;
@@ -14001,8 +13976,7 @@
 		<http://purl.org/dc/terms/title> "Customer call and call report" .
 	<https://linked.archi/examples/archisurance/provenance/run/33058f52> <http://www.w3.org/ns/prov#used> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> .
 	<https://linked.archi/examples/archisurance/plantuml/customer-relations/graph/model> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> .
-	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> <http://www.w3.org/ns/prov#wasAttributedTo> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> ;
-		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> ;
+	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> <http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> ;
 		<http://purl.org/dc/terms/identifier> "89100c4ae679fe93fc2d2cd92547ee9c1265ed07" ;
 		<https://schema.org/name> "diagrams/diagram-index.yaml" ;
 		a <http://www.w3.org/ns/prov#Entity> .
@@ -14020,12 +13994,7 @@
 	<https://linked.archi/examples/archisurance/plantuml/customer-relations/view/call-report> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-customer-relations-call-report-puml> ;
 		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/run/33058f52> .
 	<https://linked.archi/examples/archisurance/provenance/run/33058f52> <http://www.w3.org/ns/prov#used> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-customer-relations-call-report-puml> .
-	<https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> <https://schema.org/email> "k@apptik.io" ;
-		<https://schema.org/name> "Kalin Maldzhanski" ;
-		a <http://www.w3.org/ns/prov#Person> .
-	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-customer-relations-call-report-puml> <http://www.w3.org/ns/prov#wasAttributedTo> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> .
-	<https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> <http://www.w3.org/ns/prov#wasAssociatedWith> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> ;
-		<http://www.w3.org/ns/prov#endedAtTime> "2026-09-24T16:37:01+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+	<https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> <http://www.w3.org/ns/prov#endedAtTime> "2026-09-24T16:37:01+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
 		<http://purl.org/dc/terms/identifier> "89100c4ae679fe93fc2d2cd92547ee9c1265ed07" ;
 		a <http://www.w3.org/ns/prov#Activity> .
 	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-customer-relations-call-report-puml> <http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> ;
@@ -14300,8 +14269,7 @@
 		<http://purl.org/dc/terms/title> "Issuing a homeowner's policy (baseline)" .
 	<https://linked.archi/examples/archisurance/provenance/run/33058f52> <http://www.w3.org/ns/prov#used> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> .
 	<https://linked.archi/examples/archisurance/plantuml/policy-administration/graph/model> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> .
-	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> <http://www.w3.org/ns/prov#wasAttributedTo> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> ;
-		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> ;
+	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-diagram-index-yaml> <http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> ;
 		<http://purl.org/dc/terms/identifier> "89100c4ae679fe93fc2d2cd92547ee9c1265ed07" ;
 		<https://schema.org/name> "diagrams/diagram-index.yaml" ;
 		a <http://www.w3.org/ns/prov#Entity> .
@@ -14319,12 +14287,7 @@
 	<https://linked.archi/examples/archisurance/plantuml/policy-administration/view/policy-issuance-baseline> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-policies-policy-issuance-baseline-puml> ;
 		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/run/33058f52> .
 	<https://linked.archi/examples/archisurance/provenance/run/33058f52> <http://www.w3.org/ns/prov#used> <https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-policies-policy-issuance-baseline-puml> .
-	<https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> <https://schema.org/email> "k@apptik.io" ;
-		<https://schema.org/name> "Kalin Maldzhanski" ;
-		a <http://www.w3.org/ns/prov#Person> .
-	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-policies-policy-issuance-baseline-puml> <http://www.w3.org/ns/prov#wasAttributedTo> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> .
-	<https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> <http://www.w3.org/ns/prov#wasAssociatedWith> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> ;
-		<http://www.w3.org/ns/prov#endedAtTime> "2026-09-24T16:37:01+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+	<https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> <http://www.w3.org/ns/prov#endedAtTime> "2026-09-24T16:37:01+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
 		<http://purl.org/dc/terms/identifier> "89100c4ae679fe93fc2d2cd92547ee9c1265ed07" ;
 		a <http://www.w3.org/ns/prov#Activity> .
 	<https://linked.archi/examples/archisurance/provenance/source/89100c4ae679/diagrams-policies-policy-issuance-baseline-puml> <http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/89100c4ae679> ;
@@ -14653,8 +14616,7 @@
 		<http://purl.org/dc/terms/title> "Issue New Policy" .
 	<https://linked.archi/examples/archisurance/provenance/run/80c6070f> <http://www.w3.org/ns/prov#used> <https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-diagram-index-yaml> .
 	<https://linked.archi/examples/archisurance/bpmn/issue-new-policy/graph/model> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-diagram-index-yaml> .
-	<https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-diagram-index-yaml> <http://www.w3.org/ns/prov#wasAttributedTo> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> ;
-		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/8a7b59d4e05c> ;
+	<https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-diagram-index-yaml> <http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/8a7b59d4e05c> ;
 		<http://purl.org/dc/terms/identifier> "8a7b59d4e05cb1022907e8c84c46138930793f44" ;
 		<https://schema.org/name> "diagrams/diagram-index.yaml" ;
 		a <http://www.w3.org/ns/prov#Entity> .
@@ -14672,12 +14634,7 @@
 	<https://linked.archi/examples/archisurance/bpmn/issue-new-policy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-issue-new-policy-bpmn> ;
 		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/run/80c6070f> .
 	<https://linked.archi/examples/archisurance/provenance/run/80c6070f> <http://www.w3.org/ns/prov#used> <https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-issue-new-policy-bpmn> .
-	<https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> <https://schema.org/email> "k@apptik.io" ;
-		<https://schema.org/name> "Kalin Maldzhanski" ;
-		a <http://www.w3.org/ns/prov#Person> .
-	<https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-issue-new-policy-bpmn> <http://www.w3.org/ns/prov#wasAttributedTo> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> .
-	<https://linked.archi/examples/archisurance/provenance/commit/8a7b59d4e05c> <http://www.w3.org/ns/prov#wasAssociatedWith> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> ;
-		<http://www.w3.org/ns/prov#endedAtTime> "2026-09-24T16:36:59+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+	<https://linked.archi/examples/archisurance/provenance/commit/8a7b59d4e05c> <http://www.w3.org/ns/prov#endedAtTime> "2026-09-24T16:36:59+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
 		<http://purl.org/dc/terms/identifier> "8a7b59d4e05cb1022907e8c84c46138930793f44" ;
 		a <http://www.w3.org/ns/prov#Activity> .
 	<https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-issue-new-policy-bpmn> <http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/8a7b59d4e05c> ;
@@ -15538,8 +15495,7 @@
 		<http://purl.org/dc/terms/title> "Handle Claim (digital)" .
 	<https://linked.archi/examples/archisurance/provenance/run/80c6070f> <http://www.w3.org/ns/prov#used> <https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-diagram-index-yaml> .
 	<https://linked.archi/examples/archisurance/bpmn/handle-claim-digital/graph/model> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-diagram-index-yaml> .
-	<https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-diagram-index-yaml> <http://www.w3.org/ns/prov#wasAttributedTo> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> ;
-		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/8a7b59d4e05c> ;
+	<https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-diagram-index-yaml> <http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/8a7b59d4e05c> ;
 		<http://purl.org/dc/terms/identifier> "8a7b59d4e05cb1022907e8c84c46138930793f44" ;
 		<https://schema.org/name> "diagrams/diagram-index.yaml" ;
 		a <http://www.w3.org/ns/prov#Entity> .
@@ -15557,12 +15513,7 @@
 	<https://linked.archi/examples/archisurance/bpmn/handle-claim-digital> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-handle-claim-digital-bpmn> ;
 		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/run/80c6070f> .
 	<https://linked.archi/examples/archisurance/provenance/run/80c6070f> <http://www.w3.org/ns/prov#used> <https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-handle-claim-digital-bpmn> .
-	<https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> <https://schema.org/email> "k@apptik.io" ;
-		<https://schema.org/name> "Kalin Maldzhanski" ;
-		a <http://www.w3.org/ns/prov#Person> .
-	<https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-handle-claim-digital-bpmn> <http://www.w3.org/ns/prov#wasAttributedTo> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> .
-	<https://linked.archi/examples/archisurance/provenance/commit/8a7b59d4e05c> <http://www.w3.org/ns/prov#wasAssociatedWith> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> ;
-		<http://www.w3.org/ns/prov#endedAtTime> "2026-09-24T16:36:59+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+	<https://linked.archi/examples/archisurance/provenance/commit/8a7b59d4e05c> <http://www.w3.org/ns/prov#endedAtTime> "2026-09-24T16:36:59+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
 		<http://purl.org/dc/terms/identifier> "8a7b59d4e05cb1022907e8c84c46138930793f44" ;
 		a <http://www.w3.org/ns/prov#Activity> .
 	<https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-handle-claim-digital-bpmn> <http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/8a7b59d4e05c> ;
@@ -16931,8 +16882,7 @@
 		<http://purl.org/dc/terms/title> "Handle Claim" .
 	<https://linked.archi/examples/archisurance/provenance/run/80c6070f> <http://www.w3.org/ns/prov#used> <https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-diagram-index-yaml> .
 	<https://linked.archi/examples/archisurance/bpmn/handle-claim/graph/model> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-diagram-index-yaml> .
-	<https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-diagram-index-yaml> <http://www.w3.org/ns/prov#wasAttributedTo> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> ;
-		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/8a7b59d4e05c> ;
+	<https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-diagram-index-yaml> <http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/8a7b59d4e05c> ;
 		<http://purl.org/dc/terms/identifier> "8a7b59d4e05cb1022907e8c84c46138930793f44" ;
 		<https://schema.org/name> "diagrams/diagram-index.yaml" ;
 		a <http://www.w3.org/ns/prov#Entity> .
@@ -16950,12 +16900,7 @@
 	<https://linked.archi/examples/archisurance/bpmn/handle-claim> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-handle-claim-bpmn> ;
 		<http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/run/80c6070f> .
 	<https://linked.archi/examples/archisurance/provenance/run/80c6070f> <http://www.w3.org/ns/prov#used> <https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-handle-claim-bpmn> .
-	<https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> <https://schema.org/email> "k@apptik.io" ;
-		<https://schema.org/name> "Kalin Maldzhanski" ;
-		a <http://www.w3.org/ns/prov#Person> .
-	<https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-handle-claim-bpmn> <http://www.w3.org/ns/prov#wasAttributedTo> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> .
-	<https://linked.archi/examples/archisurance/provenance/commit/8a7b59d4e05c> <http://www.w3.org/ns/prov#wasAssociatedWith> <https://linked.archi/examples/archisurance/provenance/person/k%40apptik.io> ;
-		<http://www.w3.org/ns/prov#endedAtTime> "2026-09-24T16:36:59+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
+	<https://linked.archi/examples/archisurance/provenance/commit/8a7b59d4e05c> <http://www.w3.org/ns/prov#endedAtTime> "2026-09-24T16:36:59+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> ;
 		<http://purl.org/dc/terms/identifier> "8a7b59d4e05cb1022907e8c84c46138930793f44" ;
 		a <http://www.w3.org/ns/prov#Activity> .
 	<https://linked.archi/examples/archisurance/provenance/source/8a7b59d4e05c/diagrams-handle-claim-bpmn> <http://www.w3.org/ns/prov#wasGeneratedBy> <https://linked.archi/examples/archisurance/provenance/commit/8a7b59d4e05c> ;
