@@ -24,8 +24,9 @@ the one in `upstream/`, with an `@id` property on every named element, which giv
 
 ## The ArchiMate part
 
-Converted again on 2026-12-05 by the Linked.Archi ArchiMate converter (`archimate2linkedarchi` 1.3.0-SNAPSHOT, the
-converters at commit `eeeed25`), which writes the exchange file's notes as notes and its references to views as
+Converted again on 2026-12-15 by the Linked.Archi ArchiMate converter's release 1.4.0 (`archimate2linkedarchi`
+1.4.0), which writes the identifiers the file gives as `dcterms:identifier`, each name in its language, a
+connection's ends where the file gives them, the exchange file's notes as notes and its references to views as
 references, with their text:
 
 ```bash
@@ -38,6 +39,7 @@ java -jar archimate2linkedarchi.jar convert --input archisurance.xml --output ar
 
 Its four graphs, `model/archisurance/graph/model`, `…/provenance`, `…/semantic` and `…/views`, are those of
 `archisurance.trig`. Its SHACL report, against linked-archi-meta's ArchiMate 3.2 shapes with the ArchiMate 3.2
-ontology and viewpoints, is `graph/validation/archimate`. The BPMN, PlantUML, LeanIX and Backstage parts, the
+ontology and viewpoints (`archimate2linkedarchi validate -i archimate.trig -e archimate3-viewpoints`), is
+`graph/validation/archimate`. The BPMN, PlantUML, LeanIX and Backstage parts, the
 Backstage ownership derived from them (`graph/enrichment`) and the cross-model report are those of the earlier
 conversion.

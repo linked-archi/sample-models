@@ -29,7 +29,7 @@ diagram layout, organisation (folders).
 - Grouping "Key Resourcss" (a typo) in the Business Model Canvas view. Its `@id` is
   `grouping/key-resourcss`; correcting the name would change the id.
 - Against the Linked.Archi ArchiMate 3.2 SHACL shapes (core, element and relationship shapes, with the ArchiMate
-  3.2 ontology and viewpoints), the converted model reports 12 violations and 63 warnings (2026-12-05; the report
+  3.2 ontology and viewpoints), the converted model reports 12 violations and 63 warnings (2026-12-15; the report
   is the graph `graph/validation/archimate` in `archisurance.trig`):
   - 12 business actors are composed into more than one whole.
   - 63 views conform to no ArchiMate 3.x viewpoint. Assigning viewpoints is editorial work planned for a later

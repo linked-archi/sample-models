@@ -203,34 +203,34 @@ schema:item <https://example.org/la/plantuml/shop/view/checkout-sequence> .
 <https://example.org/la/plantuml/shop> <http://www.w3.org/2002/07/owl#sameAs> <https://example.org/la/plantuml/shop/model>;
 dct:isReplacedBy <https://example.org/la/plantuml/shop/model> .
 <https://example.org/la/plantuml/shop/view/inventory-domain> dct:source "inventory-domain.puml" .
-<https://example.org/la/provenance/run/ea4fa0d2> a prov:Activity;
-prov:startedAtTime "2026-11-25T13:18:59.900343+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
-prov:endedAtTime "2026-11-25T13:18:59.967098+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
-prov:wasAssociatedWith <https://example.org/la/provenance/agent/5d2070df> .
-<https://example.org/la/plantuml/shop/model> prov:generatedAtTime "2026-11-25T13:18:59.967098+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://example.org/la/provenance/agent/5d2070df> a prov:SoftwareAgent,schema:SoftwareApplication;
+<https://example.org/la/provenance/run/0315963a> a prov:Activity;
+prov:startedAtTime "2026-12-15T07:31:09.558344+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+prov:endedAtTime "2026-12-15T07:31:09.612853+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+prov:wasAssociatedWith <https://example.org/la/provenance/agent/e0acea90> .
+<https://example.org/la/plantuml/shop/model> prov:generatedAtTime "2026-12-15T07:31:09.612853+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://example.org/la/provenance/agent/e0acea90> a prov:SoftwareAgent,schema:SoftwareApplication;
 schema:name "plantuml2linkedarchi";
-schema:softwareVersion "1.3.0-SNAPSHOT" .
+schema:softwareVersion "1.4.0" .
 <https://example.org/la/provenance/source/inventory-domain-puml> a prov:Entity;
 schema:name "inventory-domain.puml" .
-<https://example.org/la/provenance/run/ea4fa0d2> prov:used <https://example.org/la/provenance/source/inventory-domain-puml> .
-<https://example.org/la/plantuml/shop/view/inventory-domain> prov:wasGeneratedBy <https://example.org/la/provenance/run/ea4fa0d2>;
+<https://example.org/la/provenance/run/0315963a> prov:used <https://example.org/la/provenance/source/inventory-domain-puml> .
+<https://example.org/la/plantuml/shop/view/inventory-domain> prov:wasGeneratedBy <https://example.org/la/provenance/run/0315963a>;
 prov:wasDerivedFrom <https://example.org/la/provenance/source/inventory-domain-puml> .
 <https://example.org/la/plantuml/shop/graph/semantic> a prov:Bundle;
-prov:wasGeneratedBy <https://example.org/la/provenance/run/ea4fa0d2>;
-prov:generatedAtTime "2026-11-25T13:18:59.967098+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+prov:wasGeneratedBy <https://example.org/la/provenance/run/0315963a>;
+prov:generatedAtTime "2026-12-15T07:31:09.612853+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
 prov:wasDerivedFrom <https://example.org/la/provenance/source/inventory-domain-puml> .
 <https://example.org/la/plantuml/shop/graph/views> a prov:Bundle;
-prov:wasGeneratedBy <https://example.org/la/provenance/run/ea4fa0d2>;
-prov:generatedAtTime "2026-11-25T13:18:59.967098+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+prov:wasGeneratedBy <https://example.org/la/provenance/run/0315963a>;
+prov:generatedAtTime "2026-12-15T07:31:09.612853+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
 prov:wasDerivedFrom <https://example.org/la/provenance/source/inventory-domain-puml> .
 <https://example.org/la/plantuml/shop/graph/model> a prov:Bundle;
-prov:wasGeneratedBy <https://example.org/la/provenance/run/ea4fa0d2>;
-prov:generatedAtTime "2026-11-25T13:18:59.967098+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+prov:wasGeneratedBy <https://example.org/la/provenance/run/0315963a>;
+prov:generatedAtTime "2026-12-15T07:31:09.612853+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://example.org/la/provenance/source/diagram-index-yaml> a prov:Entity;
 schema:name "diagram-index.yaml" .
 <https://example.org/la/plantuml/shop/graph/model> prov:wasDerivedFrom <https://example.org/la/provenance/source/diagram-index-yaml> .
-<https://example.org/la/provenance/run/ea4fa0d2> prov:used <https://example.org/la/provenance/source/diagram-index-yaml> .
+<https://example.org/la/provenance/run/0315963a> prov:used <https://example.org/la/provenance/source/diagram-index-yaml> .
 <https://example.org/la/plantuml/shop/view/inventory-domain> dct:title "Inventory Domain Model";
 dct:created "2024-01-10";
 dct:modified "2025-09-05";
@@ -242,8 +242,8 @@ dct:creator "Logistics Team";
 <https://example.org/la/plantuml/shop/view/stock-replenishment> dct:source "stock-replenishment.puml" .
 <https://example.org/la/provenance/source/stock-replenishment-puml> a prov:Entity;
 schema:name "stock-replenishment.puml" .
-<https://example.org/la/provenance/run/ea4fa0d2> prov:used <https://example.org/la/provenance/source/stock-replenishment-puml> .
-<https://example.org/la/plantuml/shop/view/stock-replenishment> prov:wasGeneratedBy <https://example.org/la/provenance/run/ea4fa0d2>;
+<https://example.org/la/provenance/run/0315963a> prov:used <https://example.org/la/provenance/source/stock-replenishment-puml> .
+<https://example.org/la/plantuml/shop/view/stock-replenishment> prov:wasGeneratedBy <https://example.org/la/provenance/run/0315963a>;
 prov:wasDerivedFrom <https://example.org/la/provenance/source/stock-replenishment-puml> .
 <https://example.org/la/plantuml/shop/graph/semantic> prov:wasDerivedFrom <https://example.org/la/provenance/source/stock-replenishment-puml> .
 <https://example.org/la/plantuml/shop/graph/views> prov:wasDerivedFrom <https://example.org/la/provenance/source/stock-replenishment-puml> .
@@ -255,8 +255,8 @@ adms:status <http://purl.org/adms/status/Completed> .
 <https://example.org/la/plantuml/shop/view/checkout-sequence> dct:source "checkout-sequence.puml" .
 <https://example.org/la/provenance/source/checkout-sequence-puml> a prov:Entity;
 schema:name "checkout-sequence.puml" .
-<https://example.org/la/provenance/run/ea4fa0d2> prov:used <https://example.org/la/provenance/source/checkout-sequence-puml> .
-<https://example.org/la/plantuml/shop/view/checkout-sequence> prov:wasGeneratedBy <https://example.org/la/provenance/run/ea4fa0d2>;
+<https://example.org/la/provenance/run/0315963a> prov:used <https://example.org/la/provenance/source/checkout-sequence-puml> .
+<https://example.org/la/plantuml/shop/view/checkout-sequence> prov:wasGeneratedBy <https://example.org/la/provenance/run/0315963a>;
 prov:wasDerivedFrom <https://example.org/la/provenance/source/checkout-sequence-puml> .
 <https://example.org/la/plantuml/shop/graph/semantic> prov:wasDerivedFrom <https://example.org/la/provenance/source/checkout-sequence-puml> .
 <https://example.org/la/plantuml/shop/graph/views> prov:wasDerivedFrom <https://example.org/la/provenance/source/checkout-sequence-puml> .
@@ -271,37 +271,37 @@ dct:description "Sequence diagram showing the checkout payment flow." .
 <https://example.org/la/plantuml/shop/graph/semantic> {<https://example.org/la/plantuml/shop/element/Warehouse> a arch:Element,arch:ModelConcept;
 arch:inModel <https://example.org/la/plantuml/shop/model>;
 a uml:Class;
-skos:notation "Warehouse";
+dct:identifier "Warehouse";
 skos:prefLabel "Warehouse"@en;
 uml:namespace <https://example.org/la/plantuml/shop/element/Inventory> .
 <https://example.org/la/plantuml/shop/element/StockItem> a arch:Element,arch:ModelConcept;
 arch:inModel <https://example.org/la/plantuml/shop/model>;
 a uml:Class;
-skos:notation "StockItem";
+dct:identifier "StockItem";
 skos:prefLabel "StockItem"@en;
 uml:namespace <https://example.org/la/plantuml/shop/element/Inventory> .
 <https://example.org/la/plantuml/shop/element/Supplier> a arch:Element,arch:ModelConcept;
 arch:inModel <https://example.org/la/plantuml/shop/model>;
 a uml:Class;
-skos:notation "Supplier";
+dct:identifier "Supplier";
 skos:prefLabel "Supplier"@en;
 uml:namespace <https://example.org/la/plantuml/shop/element/Inventory> .
 <https://example.org/la/plantuml/shop/element/Trackable> a arch:Element,arch:ModelConcept;
 arch:inModel <https://example.org/la/plantuml/shop/model>;
 a uml:Interface;
-skos:notation "Trackable";
+dct:identifier "Trackable";
 skos:prefLabel "Trackable"@en;
 uml:namespace <https://example.org/la/plantuml/shop/element/Inventory> .
 <https://example.org/la/plantuml/shop/element/StockStatus> a arch:Element,arch:ModelConcept;
 arch:inModel <https://example.org/la/plantuml/shop/model>;
 a uml:Enumeration;
-skos:notation "StockStatus";
+dct:identifier "StockStatus";
 skos:prefLabel "StockStatus"@en;
 uml:namespace <https://example.org/la/plantuml/shop/element/Inventory> .
 <https://example.org/la/plantuml/shop/element/Inventory> a arch:Element,arch:ModelConcept;
 arch:inModel <https://example.org/la/plantuml/shop/model>;
 a uml:Package;
-skos:notation "Inventory";
+dct:identifier "Inventory";
 skos:prefLabel "Inventory"@en .
 <https://example.org/la/plantuml/shop/relationship/Warehouse__StockItem__holds__4c12eba3a2a423e661b9> a arch:QualifiedRelationship,arch:ModelConcept;
 arch:inModel <https://example.org/la/plantuml/shop/model>;
@@ -348,7 +348,7 @@ uml:realizes <https://example.org/la/plantuml/shop/element/Trackable> .
 <https://example.org/la/plantuml/shop/view/inventory-domain> a arch:View,arch:Diagram;
 arch:inModel <https://example.org/la/plantuml/shop/model>;
 dct:isPartOf <https://example.org/la/plantuml/shop/model>;
-skos:notation "inventory-domain";
+dct:identifier "inventory-domain";
 skos:prefLabel "Inventory Domain Model"@en;
 arch:viewConformsToViewpoint umlvp:ClassDiagram .
 <https://example.org/la/plantuml/shop/element/Warehouse> arch:inView <https://example.org/la/plantuml/shop/view/inventory-domain> .
@@ -364,7 +364,7 @@ arch:viewConformsToViewpoint umlvp:ClassDiagram .
 <https://example.org/la/plantuml/shop/element/PurchaseOrder> a arch:Element,arch:ModelConcept;
 arch:inModel <https://example.org/la/plantuml/shop/model>;
 a uml:Class;
-skos:notation "PurchaseOrder";
+dct:identifier "PurchaseOrder";
 skos:prefLabel "PurchaseOrder"@en .
 <https://example.org/la/plantuml/shop/relationship/Warehouse__StockItem__monitors__3876ffe7497f31aeaa15> a arch:QualifiedRelationship,arch:ModelConcept;
 arch:inModel <https://example.org/la/plantuml/shop/model>;
@@ -409,7 +409,7 @@ uml:associatedWith <https://example.org/la/plantuml/shop/element/Warehouse> .
 <https://example.org/la/plantuml/shop/view/stock-replenishment> a arch:View,arch:Diagram;
 arch:inModel <https://example.org/la/plantuml/shop/model>;
 dct:isPartOf <https://example.org/la/plantuml/shop/model>;
-skos:notation "stock-replenishment";
+dct:identifier "stock-replenishment";
 skos:prefLabel "Stock Replenishment"@en;
 arch:viewConformsToViewpoint umlvp:ClassDiagram .
 <https://example.org/la/plantuml/shop/element/Warehouse> arch:inView <https://example.org/la/plantuml/shop/view/stock-replenishment> .
@@ -423,28 +423,28 @@ arch:viewConformsToViewpoint umlvp:ClassDiagram .
 <https://example.org/la/plantuml/shop/element/Customer> a arch:Element,arch:ModelConcept;
 arch:inModel <https://example.org/la/plantuml/shop/model>;
 a uml:Lifeline;
-skos:notation "Customer";
+dct:identifier "Customer";
 skos:prefLabel "Customer"@en;
 schema:keywords "actor" .
 <https://example.org/la/plantuml/shop/element/Shop> a arch:Element,arch:ModelConcept;
 arch:inModel <https://example.org/la/plantuml/shop/model>;
 a uml:Lifeline;
-skos:notation "Shop";
+dct:identifier "Shop";
 skos:prefLabel "Web Shop"@en .
 <https://example.org/la/plantuml/shop/element/PG> a arch:Element,arch:ModelConcept;
 arch:inModel <https://example.org/la/plantuml/shop/model>;
 a uml:Lifeline;
-skos:notation "PG";
+dct:identifier "PG";
 skos:prefLabel "Payment Gateway"@en .
 <https://example.org/la/plantuml/shop/element/Orders> a arch:Element,arch:ModelConcept;
 arch:inModel <https://example.org/la/plantuml/shop/model>;
 a uml:Lifeline;
-skos:notation "Orders";
+dct:identifier "Orders";
 skos:prefLabel "Order Service"@en .
 <https://example.org/la/plantuml/shop/element/DB> a arch:Element,arch:ModelConcept;
 arch:inModel <https://example.org/la/plantuml/shop/model>;
 a uml:Lifeline;
-skos:notation "DB";
+dct:identifier "DB";
 skos:prefLabel "Order DB"@en;
 schema:keywords "database" .
 <https://example.org/la/plantuml/shop/relationship/Customer__Shop__addtocart_item__498e516de80cf4ccc834> a arch:QualifiedRelationship,arch:ModelConcept;
@@ -549,7 +549,7 @@ uml:messageSort uml:Reply .
 <https://example.org/la/plantuml/shop/view/checkout-sequence> a arch:View,arch:Diagram;
 arch:inModel <https://example.org/la/plantuml/shop/model>;
 dct:isPartOf <https://example.org/la/plantuml/shop/model>;
-skos:notation "checkout-sequence";
+dct:identifier "checkout-sequence";
 skos:prefLabel "Checkout Flow"@en;
 arch:viewConformsToViewpoint umlvp:SequenceDiagram .
 <https://example.org/la/plantuml/shop/element/Customer> arch:inView <https://example.org/la/plantuml/shop/view/checkout-sequence> .
