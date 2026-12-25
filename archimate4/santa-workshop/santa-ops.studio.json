@@ -1,0 +1,1188 @@
+{
+  "format": "linked-archi-metamodel-studio/4",
+  "meta": {
+    "name": "SantaOps",
+    "title": "Santa Operations",
+    "slug": "santa-ops",
+    "prefix": "santa",
+    "baseIri": "https://example.org/north-pole/santa-ops/",
+    "version": "0.1.0",
+    "languageVersion": "1.0",
+    "status": "draft",
+    "lang": "en",
+    "creator": "Kalin Maldzhanski",
+    "publisher": "Kalin Maldzhanski",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "description": "A playful extension of ArchiMate 4.0 for the North Pole: gathering children's wishes, judging them against the Nice List, making gifts in the workshop, delivering them on Christmas Eve, and learning from the thank-you notes. An invented example for trying Metamodel Studio and la-gram.",
+    "created": "2026-12-22",
+    "modified": "2026-12-25",
+    "priorVersion": "",
+    "frameworkLabel": "",
+    "scopeNote": "",
+    "historyNote": "",
+    "changeNote": "",
+    "imports": [
+      {
+        "prefix": "am4",
+        "namespace": "https://meta.linked.archi/archimate4/onto#",
+        "base": {
+          "metamodelIri": "https://meta.linked.archi/archimate4/metamodel#ArchiMate4",
+          "version": "4.0",
+          "ontologyVersionIri": "https://meta.linked.archi/archimate4/onto/4.0#"
+        }
+      }
+    ],
+    "manifestStakeholders": [
+      "EnterpriseArchitect",
+      "BusinessArchitect",
+      "OperationsManager"
+    ],
+    "manifestConcerns": [
+      "BehaviorConcern",
+      "DependencyConcern",
+      "StakeholderConcern"
+    ],
+    "notationSetName": "",
+    "assets": {
+      "shapes": true,
+      "taxonomy": true,
+      "viewpoints": true,
+      "notation": true
+    }
+  },
+  "elements": [
+    {
+      "id": "GiftRecipient",
+      "label": "Gift Recipient",
+      "altLabels": [
+        "Child"
+      ],
+      "definition": "Someone who sends Santa a wish and, if the evaluation goes their way, finds a gift on Christmas morning.",
+      "scopeNote": "",
+      "example": "Emma, aged seven, who wants a red bicycle.",
+      "changeNote": "",
+      "parents": [
+        "am4:BusinessActor"
+      ],
+      "abstract": false,
+      "categories": [
+        "People"
+      ],
+      "notation": {
+        "fill": "#fde7ef",
+        "stroke": "#c2185b",
+        "shape": "rounded-rectangle"
+      }
+    },
+    {
+      "id": "ElfCrew",
+      "label": "Elf Crew",
+      "altLabels": [
+        "Elf team"
+      ],
+      "definition": "A team of elves that does one kind of work at the North Pole: sorting letters, making toys, wrapping, loading.",
+      "scopeNote": "",
+      "example": "",
+      "changeNote": "",
+      "parents": [
+        "am4:BusinessActor"
+      ],
+      "abstract": false,
+      "categories": [
+        "People"
+      ],
+      "notation": {
+        "fill": "#e8f5e9",
+        "stroke": "#1b5e20",
+        "shape": "rounded-rectangle"
+      }
+    },
+    {
+      "id": "Wish",
+      "label": "Wish",
+      "altLabels": [],
+      "definition": "Something a gift recipient asks Santa for: the requirement the workshop and the sleigh exist to meet.",
+      "scopeNote": "",
+      "example": "A red bicycle.",
+      "changeNote": "",
+      "parents": [
+        "am4:Requirement"
+      ],
+      "abstract": false,
+      "categories": [
+        "Wishes"
+      ],
+      "notation": {
+        "fill": "#fff8e1",
+        "stroke": "#f9a825",
+        "font": "#4e342e",
+        "shape": "parallelogram"
+      }
+    },
+    {
+      "id": "WishLetter",
+      "label": "Wish Letter",
+      "altLabels": [
+        "Letter to Santa"
+      ],
+      "definition": "The letter, drawing or message in which a recipient states their wishes; read and digitised at the North Pole.",
+      "scopeNote": "",
+      "example": "",
+      "changeNote": "",
+      "parents": [
+        "am4:BusinessObject"
+      ],
+      "abstract": false,
+      "categories": [
+        "Wishes"
+      ],
+      "notation": {
+        "fill": "#fffdf5",
+        "stroke": "#8d6e63",
+        "shape": "folder"
+      }
+    },
+    {
+      "id": "NiceListVerdict",
+      "label": "Nice List Verdict",
+      "altLabels": [],
+      "definition": "The result of checking a recipient against the Nice List: whether their wishes go on to the workshop.",
+      "scopeNote": "",
+      "example": "",
+      "changeNote": "",
+      "parents": [
+        "am4:Assessment"
+      ],
+      "abstract": false,
+      "categories": [
+        "Wishes"
+      ],
+      "notation": {
+        "fill": "#eceff1",
+        "stroke": "#455a64",
+        "font": "#37474f",
+        "shape": "octagon"
+      }
+    },
+    {
+      "id": "ToyBlueprint",
+      "label": "Toy Blueprint",
+      "altLabels": [],
+      "definition": "The design a toy is made from: parts, assembly steps and the station that builds it.",
+      "scopeNote": "",
+      "example": "",
+      "changeNote": "",
+      "parents": [
+        "am4:DataObject"
+      ],
+      "abstract": false,
+      "categories": [
+        "Workshop"
+      ],
+      "notation": {
+        "fill": "#e3f2fd",
+        "stroke": "#1565c0",
+        "shape": "rectangle"
+      }
+    },
+    {
+      "id": "Workshop",
+      "label": "Workshop",
+      "altLabels": [],
+      "definition": "A building at the North Pole where elves and their stations make and wrap gifts.",
+      "scopeNote": "",
+      "example": "",
+      "changeNote": "",
+      "parents": [
+        "am4:Facility"
+      ],
+      "abstract": false,
+      "categories": [
+        "Workshop"
+      ],
+      "notation": {
+        "fill": "#efebe9",
+        "stroke": "#5d4037",
+        "shape": "rectangle"
+      }
+    },
+    {
+      "id": "MagicalEquipment",
+      "label": "Magical Equipment",
+      "altLabels": [],
+      "definition": "Physical kit of the North Pole: workshop stations, the sleigh and the reindeer that pull it.",
+      "scopeNote": "",
+      "example": "",
+      "changeNote": "",
+      "parents": [
+        "am4:Equipment"
+      ],
+      "abstract": true,
+      "categories": [
+        "Equipment"
+      ],
+      "notation": {}
+    },
+    {
+      "id": "WorkshopStation",
+      "label": "Workshop Station",
+      "altLabels": [],
+      "definition": "A machine or bench in a workshop that makes, assembles or wraps one kind of gift.",
+      "scopeNote": "",
+      "example": "",
+      "changeNote": "",
+      "parents": [
+        "MagicalEquipment"
+      ],
+      "abstract": false,
+      "categories": [
+        "Equipment"
+      ],
+      "notation": {
+        "fill": "#f1f8e9",
+        "stroke": "#558b2f",
+        "font": "#33691e",
+        "shape": "hexagon"
+      }
+    },
+    {
+      "id": "Sleigh",
+      "label": "Sleigh",
+      "altLabels": [],
+      "definition": "The vehicle that carries every gift around the world in one night.",
+      "scopeNote": "",
+      "example": "",
+      "changeNote": "",
+      "parents": [
+        "MagicalEquipment"
+      ],
+      "abstract": false,
+      "categories": [
+        "Equipment"
+      ],
+      "notation": {
+        "fill": "#ffebee",
+        "stroke": "#b71c1c",
+        "shape": "rounded-rectangle"
+      }
+    },
+    {
+      "id": "Reindeer",
+      "label": "Reindeer",
+      "altLabels": [],
+      "definition": "One of the flying reindeer harnessed to the sleigh.",
+      "scopeNote": "",
+      "example": "",
+      "changeNote": "",
+      "parents": [
+        "MagicalEquipment"
+      ],
+      "abstract": false,
+      "categories": [
+        "Equipment"
+      ],
+      "notation": {
+        "fill": "#d7ccc8",
+        "stroke": "#4e342e",
+        "shape": "ellipse"
+      }
+    },
+    {
+      "id": "Gift",
+      "label": "Gift",
+      "altLabels": [
+        "Present"
+      ],
+      "definition": "A made and wrapped thing for one recipient, meant to fulfil one of their wishes.",
+      "scopeNote": "",
+      "example": "",
+      "changeNote": "",
+      "parents": [
+        "am4:Material"
+      ],
+      "abstract": false,
+      "categories": [
+        "Delivery"
+      ],
+      "notation": {
+        "fill": "#ffcdd2",
+        "stroke": "#c62828",
+        "font": "#b71c1c",
+        "shape": "rectangle"
+      }
+    },
+    {
+      "id": "DeliveryRoute",
+      "label": "Delivery Route",
+      "altLabels": [],
+      "definition": "The path the sleigh flies on Christmas Eve, time zone by time zone, from east to west.",
+      "scopeNote": "",
+      "example": "",
+      "changeNote": "",
+      "parents": [
+        "am4:DistributionNetwork"
+      ],
+      "abstract": false,
+      "categories": [
+        "Delivery"
+      ],
+      "notation": {
+        "fill": "#e1f5fe",
+        "stroke": "#0277bd",
+        "font": "#01579b",
+        "shape": "parallelogram"
+      }
+    },
+    {
+      "id": "Chimney",
+      "label": "Chimney",
+      "altLabels": [
+        "Delivery point"
+      ],
+      "definition": "Where a household takes in its gifts: the chimney, or whatever the household offers instead.",
+      "scopeNote": "",
+      "example": "",
+      "changeNote": "",
+      "parents": [
+        "am4:BusinessInterface"
+      ],
+      "abstract": false,
+      "categories": [
+        "Delivery"
+      ],
+      "notation": {
+        "fill": "#ffccbc",
+        "stroke": "#bf360c",
+        "font": "#4e342e",
+        "shape": "rectangle"
+      }
+    },
+    {
+      "id": "ThankYouNote",
+      "label": "Thank-You Note",
+      "altLabels": [],
+      "definition": "What a recipient sends back after Christmas: a note, a drawing, a photo of the gift in use.",
+      "scopeNote": "",
+      "example": "",
+      "changeNote": "",
+      "parents": [
+        "am4:BusinessObject"
+      ],
+      "abstract": false,
+      "categories": [
+        "Feedback"
+      ],
+      "notation": {
+        "fill": "#fffde7",
+        "stroke": "#f9a825",
+        "font": "#4e342e",
+        "shape": "folder"
+      }
+    },
+    {
+      "id": "DelightOutcome",
+      "label": "Delight Outcome",
+      "altLabels": [],
+      "definition": "How happy a recipient was on Christmas morning: the result the whole operation is judged by.",
+      "scopeNote": "",
+      "example": "",
+      "changeNote": "",
+      "parents": [
+        "am4:Outcome"
+      ],
+      "abstract": false,
+      "categories": [
+        "Feedback"
+      ],
+      "notation": {
+        "fill": "#fff3e0",
+        "stroke": "#ef6c00",
+        "font": "#4e342e",
+        "shape": "ellipse"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "Wishing",
+      "label": "Wishing",
+      "predicate": "wishesFor",
+      "predicateLabel": "",
+      "predicateDefinition": "",
+      "notation": "w",
+      "parent": "am4:Association",
+      "definition": "A gift recipient asks for a wish.",
+      "scopeNote": "",
+      "changeNote": "",
+      "domain": [
+        "GiftRecipient"
+      ],
+      "range": [
+        "Wish"
+      ],
+      "categories": [
+        "RequestLinks"
+      ],
+      "style": {
+        "line": "dashed",
+        "source": "none",
+        "target": "open",
+        "stroke": "#c2185b"
+      }
+    },
+    {
+      "id": "Expression",
+      "label": "Expression",
+      "predicate": "expresses",
+      "predicateLabel": "",
+      "predicateDefinition": "",
+      "notation": "e",
+      "parent": "am4:Realization",
+      "definition": "A wish letter states a wish in the recipient's own words.",
+      "scopeNote": "",
+      "changeNote": "",
+      "domain": [
+        "WishLetter"
+      ],
+      "range": [
+        "Wish"
+      ],
+      "categories": [
+        "RequestLinks"
+      ],
+      "style": {
+        "line": "dotted",
+        "source": "none",
+        "target": "hollow-triangle",
+        "stroke": "#6d4c41"
+      }
+    },
+    {
+      "id": "Verdict",
+      "label": "Verdict",
+      "predicate": "judges",
+      "predicateLabel": "",
+      "predicateDefinition": "",
+      "notation": "j",
+      "parent": "am4:Association",
+      "definition": "A Nice List verdict is about one gift recipient.",
+      "scopeNote": "",
+      "changeNote": "",
+      "domain": [
+        "NiceListVerdict"
+      ],
+      "range": [
+        "GiftRecipient"
+      ],
+      "categories": [
+        "RequestLinks"
+      ],
+      "style": {
+        "line": "dashed",
+        "source": "circle",
+        "target": "open",
+        "stroke": "#455a64"
+      }
+    },
+    {
+      "id": "Fulfilment",
+      "label": "Fulfilment",
+      "predicate": "fulfils",
+      "predicateLabel": "",
+      "predicateDefinition": "",
+      "notation": "l",
+      "parent": "am4:Realization",
+      "definition": "A gift meets a wish: the one asked for, or an agreed substitute.",
+      "scopeNote": "",
+      "changeNote": "",
+      "domain": [
+        "Gift"
+      ],
+      "range": [
+        "Wish"
+      ],
+      "categories": [
+        "FulfilmentLinks"
+      ],
+      "style": {
+        "line": "dotted",
+        "source": "none",
+        "target": "hollow-triangle",
+        "stroke": "#2e7d32"
+      }
+    },
+    {
+      "id": "Delivery",
+      "label": "Delivery",
+      "predicate": "deliveredThrough",
+      "predicateLabel": "",
+      "predicateDefinition": "",
+      "notation": "d",
+      "parent": "am4:Association",
+      "definition": "A gift reaches its household through a chimney on Christmas Eve.",
+      "scopeNote": "",
+      "changeNote": "",
+      "domain": [
+        "Gift"
+      ],
+      "range": [
+        "Chimney"
+      ],
+      "categories": [
+        "FulfilmentLinks"
+      ],
+      "style": {
+        "line": "dashed",
+        "source": "none",
+        "target": "filled",
+        "stroke": "#c62828"
+      }
+    },
+    {
+      "id": "Harnessing",
+      "label": "Harnessing",
+      "predicate": "harnesses",
+      "predicateLabel": "",
+      "predicateDefinition": "",
+      "notation": "h",
+      "parent": "am4:Aggregation",
+      "definition": "A sleigh has a reindeer harnessed to it for the night.",
+      "scopeNote": "",
+      "changeNote": "",
+      "domain": [
+        "Sleigh"
+      ],
+      "range": [
+        "Reindeer"
+      ],
+      "categories": [
+        "FulfilmentLinks"
+      ],
+      "style": {
+        "line": "solid",
+        "source": "diamond",
+        "target": "none",
+        "stroke": "#795548"
+      }
+    },
+    {
+      "id": "Gratitude",
+      "label": "Gratitude",
+      "predicate": "thanksFor",
+      "predicateLabel": "",
+      "predicateDefinition": "",
+      "notation": "k",
+      "parent": "am4:Association",
+      "definition": "A thank-you note is about one gift.",
+      "scopeNote": "",
+      "changeNote": "",
+      "domain": [
+        "ThankYouNote"
+      ],
+      "range": [
+        "Gift"
+      ],
+      "categories": [
+        "FeedbackLinks"
+      ],
+      "style": {
+        "line": "dotted",
+        "source": "none",
+        "target": "filled",
+        "stroke": "#f9a825"
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "id": "ageYears",
+      "label": "Age (years)",
+      "definition": "How old a gift recipient is, which decides which toys are safe for them.",
+      "domain": [
+        "GiftRecipient"
+      ],
+      "datatype": "xsd:integer",
+      "values": [],
+      "required": false,
+      "multiple": false,
+      "deprecated": false
+    },
+    {
+      "id": "wishPriority",
+      "label": "Wish priority",
+      "definition": "How much the recipient wants it: what they would trade the rest for, or a dream.",
+      "domain": [
+        "Wish"
+      ],
+      "datatype": "xsd:string",
+      "values": [
+        "must-have",
+        "nice-to-have",
+        "dream"
+      ],
+      "required": false,
+      "multiple": false,
+      "deprecated": false
+    },
+    {
+      "id": "feasibility",
+      "label": "Feasibility",
+      "definition": "Whether the workshop can make it: with its stations, only with magic, or not at all.",
+      "domain": [
+        "Wish"
+      ],
+      "datatype": "xsd:string",
+      "values": [
+        "buildable",
+        "needs-magic",
+        "impossible"
+      ],
+      "required": false,
+      "multiple": false,
+      "deprecated": false
+    },
+    {
+      "id": "behaviourVerdict",
+      "label": "Behaviour verdict",
+      "definition": "What the Nice List check concluded about the recipient this year.",
+      "domain": [
+        "NiceListVerdict"
+      ],
+      "datatype": "xsd:string",
+      "values": [
+        "nice",
+        "mostly nice",
+        "naughty"
+      ],
+      "required": true,
+      "multiple": false,
+      "deprecated": false
+    },
+    {
+      "id": "weightKg",
+      "label": "Weight (kg)",
+      "definition": "How much a wrapped gift weighs: the sleigh's payload is counted in it.",
+      "domain": [
+        "Gift"
+      ],
+      "datatype": "xsd:decimal",
+      "values": [],
+      "required": false,
+      "multiple": false,
+      "deprecated": false
+    },
+    {
+      "id": "noseLumens",
+      "label": "Nose brightness (lm)",
+      "definition": "How brightly a reindeer's nose shines, for flying in fog.",
+      "domain": [
+        "Reindeer"
+      ],
+      "datatype": "xsd:integer",
+      "values": [],
+      "required": false,
+      "multiple": false,
+      "deprecated": false
+    },
+    {
+      "id": "cookiesLeftOut",
+      "label": "Cookies left out",
+      "definition": "Whether the household leaves cookies by the chimney.",
+      "domain": [
+        "Chimney"
+      ],
+      "datatype": "xsd:boolean",
+      "values": [],
+      "required": false,
+      "multiple": false,
+      "deprecated": false
+    },
+    {
+      "id": "delightScore",
+      "label": "Delight score",
+      "definition": "How happy the recipient was, from 1 (polite smile) to 5 (shrieks of joy).",
+      "domain": [
+        "DelightOutcome"
+      ],
+      "datatype": "xsd:integer",
+      "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "required": false,
+      "multiple": false,
+      "deprecated": false
+    }
+  ],
+  "rules": {
+    "Wishing": [
+      "GiftRecipient|Wish"
+    ],
+    "Expression": [
+      "WishLetter|Wish"
+    ],
+    "Verdict": [
+      "NiceListVerdict|GiftRecipient"
+    ],
+    "Fulfilment": [
+      "Gift|Wish"
+    ],
+    "Delivery": [
+      "Gift|Chimney"
+    ],
+    "Harnessing": [
+      "Sleigh|Reindeer"
+    ],
+    "Gratitude": [
+      "ThankYouNote|Gift"
+    ]
+  },
+  "taxonomy": {
+    "label": "Santa Operations Concept Scheme",
+    "categories": [
+      {
+        "id": "Elements",
+        "label": "Elements",
+        "definition": "",
+        "parent": "",
+        "standsFor": "",
+        "categoryOrder": [],
+        "memberOrder": [],
+        "orderLabel": ""
+      },
+      {
+        "id": "People",
+        "label": "People",
+        "definition": "Who asks, and who does the work.",
+        "parent": "Elements",
+        "standsFor": "",
+        "categoryOrder": [],
+        "memberOrder": [
+          "GiftRecipient",
+          "ElfCrew"
+        ],
+        "orderLabel": ""
+      },
+      {
+        "id": "Wishes",
+        "label": "Wishes",
+        "definition": "What is asked for, in what words, and the verdict on who asked.",
+        "parent": "Elements",
+        "standsFor": "",
+        "categoryOrder": [],
+        "memberOrder": [
+          "Wish",
+          "WishLetter",
+          "NiceListVerdict"
+        ],
+        "orderLabel": ""
+      },
+      {
+        "id": "Workshop",
+        "label": "Workshop",
+        "definition": "Where and from what gifts are made.",
+        "parent": "Elements",
+        "standsFor": "",
+        "categoryOrder": [],
+        "memberOrder": [
+          "Workshop",
+          "ToyBlueprint"
+        ],
+        "orderLabel": ""
+      },
+      {
+        "id": "Equipment",
+        "label": "Magical equipment",
+        "definition": "The North Pole's physical kit.",
+        "parent": "Elements",
+        "standsFor": "MagicalEquipment",
+        "categoryOrder": [],
+        "memberOrder": [
+          "WorkshopStation",
+          "Sleigh",
+          "Reindeer"
+        ],
+        "orderLabel": ""
+      },
+      {
+        "id": "Delivery",
+        "label": "Delivery",
+        "definition": "What is delivered, along which route, to which chimney.",
+        "parent": "Elements",
+        "standsFor": "",
+        "categoryOrder": [],
+        "memberOrder": [
+          "Gift",
+          "DeliveryRoute",
+          "Chimney"
+        ],
+        "orderLabel": ""
+      },
+      {
+        "id": "Feedback",
+        "label": "Feedback",
+        "definition": "What comes back after Christmas morning.",
+        "parent": "Elements",
+        "standsFor": "",
+        "categoryOrder": [],
+        "memberOrder": [
+          "ThankYouNote",
+          "DelightOutcome"
+        ],
+        "orderLabel": ""
+      },
+      {
+        "id": "Relationships",
+        "label": "Relationships",
+        "definition": "",
+        "parent": "",
+        "standsFor": "",
+        "categoryOrder": [],
+        "memberOrder": [],
+        "orderLabel": ""
+      },
+      {
+        "id": "RequestLinks",
+        "label": "Request links",
+        "definition": "Between recipients, their letters, wishes and verdicts.",
+        "parent": "Relationships",
+        "standsFor": "",
+        "categoryOrder": [],
+        "memberOrder": [],
+        "orderLabel": ""
+      },
+      {
+        "id": "FulfilmentLinks",
+        "label": "Fulfilment links",
+        "definition": "Between gifts, wishes, chimneys and the sleigh.",
+        "parent": "Relationships",
+        "standsFor": "",
+        "categoryOrder": [],
+        "memberOrder": [],
+        "orderLabel": ""
+      },
+      {
+        "id": "FeedbackLinks",
+        "label": "Feedback links",
+        "definition": "Between thank-you notes and gifts.",
+        "parent": "Relationships",
+        "standsFor": "",
+        "categoryOrder": [],
+        "memberOrder": [],
+        "orderLabel": ""
+      }
+    ],
+    "paletteGrouping": {
+      "id": "PaletteGrouping",
+      "label": "",
+      "definition": "",
+      "members": [
+        "Elements"
+      ]
+    },
+    "diagramGroupOrder": {
+      "id": "DiagramGroupOrder",
+      "label": "",
+      "definition": "",
+      "scopeNote": "",
+      "members": [
+        "People",
+        "Wishes",
+        "Workshop",
+        "Equipment",
+        "Delivery",
+        "Feedback"
+      ]
+    }
+  },
+  "proposalOrders": [
+    {
+      "id": "ProposalOrder",
+      "label": "",
+      "definition": "",
+      "scopeNote": "",
+      "members": [
+        "Wishing",
+        "Expression",
+        "Verdict",
+        "Fulfilment",
+        "Delivery",
+        "Harnessing",
+        "Gratitude"
+      ],
+      "domain": [],
+      "range": []
+    }
+  ],
+  "shapes": [],
+  "stakeholders": [
+    {
+      "id": "HeadElf",
+      "label": "Head Elf",
+      "definition": "Runs the workshop: what gets made, by which crew, at which station, by when.",
+      "concerns": [
+        "WishCoverage",
+        "ChristmasEveReadiness"
+      ]
+    },
+    {
+      "id": "SleighOperationsLead",
+      "label": "Sleigh Operations Lead",
+      "definition": "Answers for Christmas Eve: the load, the reindeer, the route and the weather.",
+      "concerns": [
+        "ChristmasEveReadiness"
+      ]
+    },
+    {
+      "id": "ChiefDelightOfficer",
+      "label": "Chief Delight Officer",
+      "definition": "Mrs. Claus's hat: whether children were delighted, and what to change next year.",
+      "concerns": [
+        "ChildDelight",
+        "WishCoverage"
+      ]
+    }
+  ],
+  "concerns": [
+    {
+      "id": "WishCoverage",
+      "label": "Wish coverage",
+      "definition": "Whether every nice recipient's must-have wish is met by a gift, or an agreed substitute."
+    },
+    {
+      "id": "ChristmasEveReadiness",
+      "label": "Christmas Eve readiness",
+      "definition": "Whether everything is made, wrapped, loaded and routed before 18:00 on 24 December."
+    },
+    {
+      "id": "ChildDelight",
+      "label": "Child delight",
+      "definition": "How happy recipients were on Christmas morning, and why."
+    }
+  ],
+  "purposes": [],
+  "viewpointCategories": [
+    {
+      "id": "NorthPoleViewpoints",
+      "label": "North Pole viewpoints",
+      "definition": "",
+      "parent": ""
+    }
+  ],
+  "viewpoints": [
+    {
+      "id": "ChristmasOverviewViewpoint",
+      "label": "Christmas at a Glance",
+      "definition": "The value stream from wish to delight, and what drives it.",
+      "concepts": [
+        "am4:ValueStream",
+        "am4:Goal",
+        "am4:Driver",
+        "am4:Flow",
+        "am4:Influence"
+      ],
+      "stakeholders": [
+        "ChiefDelightOfficer",
+        "archvp:EnterpriseArchitect"
+      ],
+      "concerns": [
+        "ChildDelight"
+      ],
+      "purposes": [
+        "archvp:Informing"
+      ],
+      "viewTypes": [
+        "Diagram",
+        "Catalog"
+      ],
+      "categories": [
+        "NorthPoleViewpoints"
+      ]
+    },
+    {
+      "id": "WishIntakeViewpoint",
+      "label": "Wish Intake",
+      "definition": "How letters become approved wishes: recipients, letters, wishes, verdicts, and the processes, roles and systems that handle them.",
+      "concepts": [
+        "NiceListVerdict",
+        "GiftRecipient",
+        "am4:Service",
+        "am4:BusinessInterface",
+        "Wish",
+        "WishLetter",
+        "am4:Assessment",
+        "am4:Event",
+        "am4:Process",
+        "am4:BusinessObject",
+        "am4:DataObject",
+        "am4:ApplicationComponent",
+        "am4:Role",
+        "ElfCrew",
+        "am4:BusinessActor",
+        "Wishing",
+        "Expression",
+        "Verdict",
+        "am4:Influence",
+        "am4:Triggering",
+        "am4:Realization",
+        "am4:Assignment",
+        "am4:Serving",
+        "am4:ReadAccess",
+        "am4:WriteAccess"
+      ],
+      "stakeholders": [
+        "ChiefDelightOfficer",
+        "HeadElf"
+      ],
+      "concerns": [
+        "WishCoverage"
+      ],
+      "purposes": [
+        "archvp:Designing",
+        "archvp:Deciding"
+      ],
+      "viewTypes": [
+        "Diagram",
+        "Catalog"
+      ],
+      "categories": [
+        "NorthPoleViewpoints"
+      ]
+    },
+    {
+      "id": "WorkshopViewpoint",
+      "label": "Workshop",
+      "definition": "How approved wishes become wrapped gifts: steps, roles, crews, stations, blueprints, and the wish each gift fulfils.",
+      "concepts": [
+        "am4:BusinessObject",
+        "ToyBlueprint",
+        "am4:Event",
+        "am4:Process",
+        "am4:Role",
+        "am4:ApplicationComponent",
+        "ElfCrew",
+        "am4:BusinessActor",
+        "am4:Location",
+        "Workshop",
+        "WorkshopStation",
+        "Gift",
+        "Wish",
+        "am4:Triggering",
+        "am4:Assignment",
+        "am4:ReadAccess",
+        "am4:WriteAccess",
+        "Fulfilment"
+      ],
+      "stakeholders": [
+        "HeadElf"
+      ],
+      "concerns": [
+        "WishCoverage",
+        "ChristmasEveReadiness"
+      ],
+      "purposes": [
+        "archvp:Designing"
+      ],
+      "viewTypes": [
+        "Diagram",
+        "Catalog"
+      ],
+      "categories": [
+        "NorthPoleViewpoints"
+      ]
+    },
+    {
+      "id": "ChristmasEveDeliveryViewpoint",
+      "label": "Christmas Eve Delivery",
+      "definition": "The one night: loading, the flight, the reindeer team, the route, and which gift goes down which chimney.",
+      "concepts": [
+        "am4:DataObject",
+        "am4:ApplicationComponent",
+        "am4:Event",
+        "am4:Process",
+        "am4:Role",
+        "ElfCrew",
+        "am4:BusinessActor",
+        "Sleigh",
+        "DeliveryRoute",
+        "Reindeer",
+        "Gift",
+        "Chimney",
+        "GiftRecipient",
+        "am4:Triggering",
+        "am4:Assignment",
+        "Harnessing",
+        "am4:Association",
+        "am4:ReadAccess",
+        "Delivery",
+        "am4:Composition"
+      ],
+      "stakeholders": [
+        "SleighOperationsLead",
+        "archvp:OperationsManager"
+      ],
+      "concerns": [
+        "ChristmasEveReadiness"
+      ],
+      "purposes": [
+        "archvp:Designing",
+        "archvp:Informing"
+      ],
+      "viewTypes": [
+        "Diagram",
+        "Catalog"
+      ],
+      "categories": [
+        "NorthPoleViewpoints"
+      ]
+    },
+    {
+      "id": "FeedbackLoopViewpoint",
+      "label": "Feedback Loop",
+      "definition": "What comes back after Christmas morning, how delighted each recipient was, and what changes next year.",
+      "concepts": [
+        "am4:Event",
+        "am4:Process",
+        "am4:Role",
+        "am4:BusinessActor",
+        "am4:BusinessObject",
+        "GiftRecipient",
+        "ThankYouNote",
+        "Gift",
+        "Wish",
+        "DelightOutcome",
+        "am4:Goal",
+        "am4:Assessment",
+        "am4:Influence",
+        "am4:Triggering",
+        "am4:Flow",
+        "am4:WriteAccess",
+        "am4:Assignment",
+        "am4:Association",
+        "Gratitude",
+        "am4:ReadAccess",
+        "am4:Realization"
+      ],
+      "stakeholders": [
+        "ChiefDelightOfficer"
+      ],
+      "concerns": [
+        "ChildDelight"
+      ],
+      "purposes": [
+        "archvp:Deciding"
+      ],
+      "viewTypes": [
+        "Diagram",
+        "Catalog"
+      ],
+      "categories": [
+        "NorthPoleViewpoints"
+      ]
+    }
+  ],
+  "externalConcepts": []
+}

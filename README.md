@@ -18,6 +18,19 @@ The RDF files are what the tools read. The files beside them are the inputs a Li
 from: the source diagrams, `diagram-index.yaml`, which collects a model's diagrams as its views, and
 `identity-lock.yaml`, which keeps the IRIs the same from one conversion to the next.
 
+## A language of one's own
+
+A model in an extension of ArchiMate 4, with the extension beside it: its Metamodel Studio project, and the
+documents the studio generates from it. Invented, playful, under `example.org`.
+
+| Model | Language | RDF | Base IRI | Shows |
+| --- | --- | --- | --- | --- |
+| [Santa's Workshop](archimate4/santa-workshop/) | ArchiMate 4 and Santa Operations | `santa-workshop.trig` | `https://example.org/north-pole/workshop/` | a custom metamodel, named styles, a look per presentation, three annotation overlays |
+
+The metamodel's IRIs resolve nowhere, so la-gram cannot fetch it: upload the folder `metamodel/` with
+*Metamodels › Upload metamodel or asset files…* before opening the model. `santa-ops.studio.json` opens in
+Metamodel Studio. The folder's README says what is in both.
+
 ## Several languages, one graph
 
 Two case studies, each a graph that joins models in several languages: every source converted to RDF in a
