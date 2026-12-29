@@ -65,9 +65,9 @@ Base `https://example.org/north-pole/santa-ops/`, manifest `…/metamodel#SantaO
 
 Every rule is a pair its ArchiMate 4.0 parent allows. Attributes: `ageYears`, `wishPriority`
 (must-have, nice-to-have, dream), `feasibility` (buildable, needs-magic, impossible), `behaviourVerdict`
-(nice, mostly nice, naughty; required), `weightKg`, `noseLumens`, `cookiesLeftOut`, `delightScore` (1 to 5).
-Five viewpoints, one for each diagram, with three stakeholders of its own: Head Elf, Sleigh Operations
-Lead, Chief Delight Officer.
+(nice, mostly nice, naughty; required), `weightKg`, `noseLumens`, `cookiesLeftOut` (yes, no), `delightScore`
+(1 to 5). Five viewpoints, one for each diagram, with three stakeholders of its own: Head Elf, Sleigh
+Operations Lead, Chief Delight Officer.
 
 ## The model
 
@@ -77,16 +77,17 @@ Lead, Chief Delight Officer.
 | 1 Wish intake and evaluation | Wish Intake | children, letters, wishes, Nice List verdicts; receive, digitise, evaluate; the Elf-OCR scanner and the Ledger |
 | 2 The workshop | Workshop | plan, build, check, wrap; crews, roles, stations in the Main Toy Workshop; blueprints; which gift fulfils which wish |
 | 3 Christmas Eve delivery | Christmas Eve Delivery | load, fly, deliver; Santa, the sleigh and its reindeer, the route; gifts down chimneys |
-| 4 Feedback loop | Feedback Loop | thank-you notes, delight outcomes, the goal, and the lessons that flow back into next year's evaluation |
+| 4 Feedback loop | Feedback Loop | the thank-you notes; each child's wish, the gift that fulfils it and how delighted the child was; the goal, and the lessons that flow back into next year's evaluation |
 
 The model follows ArchiMate 4.0's layering: an actor, a crew or a system is assigned to a role, and the
-role to a process. Every process has a role that performs it, and every application a role that owns it.
-All 132 relationships are permitted by ArchiMate 4.0's tables or the Santa rules, and la-gram's
-validation reports no violation and no warning.
+role to a process. Every process has a role that performs it. Every application has an owner: an elf
+crew, or Mrs. Claus for the Ledger. All 132 relationships are permitted by ArchiMate 4.0's tables or the
+Santa rules, and la-gram's validation reports no violation and no warning from version 0.7.0 on. Version
+0.6.0 warns that three applications have no owner, because it does not count a crew as one.
 
 Eleven relationships are in the model but drawn in no diagram, to keep the diagrams readable: the five
 realizations of a value-stream stage by a process, the Wish evaluator's assignments to the two steps
-inside *Evaluate wishes*, and the four *owns* associations from a role to its application. *Draw
+inside *Evaluate wishes*, and the four *owns* associations from an owner to its application. *Draw
 relationships…* on an element's right-click menu draws those it has with the others in the diagram.
 Six more are shown by nesting instead of a line: the steps inside *Evaluate wishes*, the stations inside
 the workshop, the workshop inside the North Pole.

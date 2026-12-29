@@ -141,7 +141,7 @@ m:model a arch:Model;
     arch-vis:usesStyleSet <styleset/north-pole-house-styles>;
     arch:modelConformsToMetamodel am4mm:ArchiMate4, santamm:SantaOps;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-25T12:42:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
     skos:definition "A playful sample: how the North Pole gathers children's wishes, evaluates them, makes gifts in the workshop, delivers them on Christmas Eve and learns from the thank-you notes. ArchiMate 4.0 with the Santa Operations extension, its styles, presentations and three annotation overlays. Every name in it is invented."@en;
     skos:prefLabel "Santa's Workshop: from wish to delight"@en;
     vann:preferredNamespacePrefix "m";
@@ -173,7 +173,8 @@ me:app-route-planner a am4:ApplicationComponent;
     arch:inModel m:model;
     arch:inView mv:christmas-eve;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "Works out the order of the chimneys, so that the sleigh reaches every one before sunrise."@en;
     skos:prefLabel "Sleigh Route Planner"@en.
 me:app-workshop-planner a am4:ApplicationComponent;
     am4:assignedTo me:role-production-scheduler;
@@ -181,13 +182,15 @@ me:app-workshop-planner a am4:ApplicationComponent;
     arch:inModel m:model;
     arch:inView mv:workshop;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "Plans which toy is made when, so that the last one is wrapped by Christmas Eve."@en;
     skos:prefLabel "Workshop Planning System"@en.
 me:approved-list a am4:BusinessObject;
     arch:inModel m:model;
     arch:inView mv:wish-intake, mv:workshop;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "The wishes that the workshop may start on, signed off by 1 December."@en;
     skos:prefLabel "Approved wish list"@en.
 me:assess-unicorn a am4:Assessment;
     am4:influences me:wish-unicorn;
@@ -195,7 +198,8 @@ me:assess-unicorn a am4:Assessment;
     arch:inModel m:model;
     arch:inView mv:feedback, mv:wish-intake;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "The workshop can make a plush unicorn, but not one that gallops."@en;
     skos:prefLabel "Unicorns are not buildable (yet)"@en.
 me:bp-bike a santa:ToyBlueprint;
     arch:inModel m:model;
@@ -219,22 +223,22 @@ me:chimney-emma a santa:Chimney;
     arch:inModel m:model;
     arch:inView mv:christmas-eve;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    santa:cookiesLeftOut true;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    santa:cookiesLeftOut "yes";
     skos:prefLabel "Emma's chimney"@en.
 me:chimney-leo a santa:Chimney;
     arch:inModel m:model;
     arch:inView mv:christmas-eve;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    santa:cookiesLeftOut false;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    santa:cookiesLeftOut "no";
     skos:prefLabel "Leo's chimney"@en.
 me:chimney-mia a santa:Chimney;
     arch:inModel m:model;
     arch:inView mv:christmas-eve;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    santa:cookiesLeftOut true;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    santa:cookiesLeftOut "yes";
     skos:prefLabel "Mia's chimney"@en.
 me:comet a santa:Reindeer;
     arch:inModel m:model;
@@ -254,7 +258,8 @@ me:driver-xmas a am4:Driver;
     arch:inModel m:model;
     arch:inView mv:christmas-at-a-glance;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "The one deadline nobody can move. A gift that arrives after Christmas morning is late."@en;
     skos:prefLabel "Christmas comes once a year"@en.
 me:emma a santa:GiftRecipient;
     am4:associatedWith me:note-emma;
@@ -264,10 +269,11 @@ me:emma a santa:GiftRecipient;
     arch:inModel m:model;
     arch:inView mv:christmas-eve, mv:feedback, mv:wish-intake;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
     santa:ageYears 7;
     santa:qualifiedWishing mr:wishing-emma-wish-bike;
     santa:wishesFor me:wish-bike;
+    skos:definition "Wants a red bicycle, and says thank you with a drawing."@en;
     skos:prefLabel "Emma"@en.
 me:ev-approved a am4:Event;
     am4:qualifiedTriggering mr:triggering-ev-approved-p-plan;
@@ -336,9 +342,9 @@ me:gift-globe a santa:Gift;
     skos:prefLabel "Snow globe, wrapped"@en.
 me:gift-plush a santa:Gift;
     arch:inModel m:model;
-    arch:inView mv:christmas-eve, mv:workshop;
+    arch:inView mv:christmas-eve, mv:feedback, mv:workshop;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
     santa:deliveredThrough me:chimney-mia;
     santa:fulfils me:wish-unicorn;
     santa:qualifiedDelivery mr:delivery-gift-plush-chimney-mia;
@@ -349,7 +355,8 @@ me:goal-delight a am4:Goal;
     arch:inModel m:model;
     arch:inView mv:christmas-at-a-glance, mv:feedback;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "What the whole operation is for. Each child's delight score shows how close it came."@en;
     skos:prefLabel "Every nice child delighted on Christmas morning"@en.
 me:leo a santa:GiftRecipient;
     am4:associatedWith me:note-leo;
@@ -359,16 +366,18 @@ me:leo a santa:GiftRecipient;
     arch:inModel m:model;
     arch:inView mv:christmas-eve, mv:feedback, mv:wish-intake;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
     santa:ageYears 9;
     santa:qualifiedWishing mr:wishing-leo-wish-dino;
     santa:wishesFor me:wish-dino;
+    skos:definition "Wants a dinosaur robot that roars, and was mostly nice this year."@en;
     skos:prefLabel "Leo"@en.
 me:lessons a am4:BusinessObject;
     arch:inModel m:model;
     arch:inView mv:feedback;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "What to do differently next year, such as talking about real unicorns when the letter arrives."@en;
     skos:prefLabel "Lessons for next year"@en.
 me:letter-emma a santa:WishLetter;
     arch:inModel m:model;
@@ -396,11 +405,14 @@ me:letter-mia a santa:WishLetter;
     skos:prefLabel "Mia's letter (in crayon)"@en.
 me:letter-room-elves a santa:ElfCrew;
     am4:assignedTo me:role-letter-sorter;
+    am4:associatedWith me:app-elf-ocr;
     am4:qualifiedAssignment mr:assignment-letter-room-elves-role-letter-sorter;
+    am4:qualifiedAssociation mr:association-letter-room-elves-app-elf-ocr;
     arch:inModel m:model;
     arch:inView mv:wish-intake;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "Sorts the letters, and looks after the Elf-OCR Letter Scanner."@en;
     skos:prefLabel "Letter Room Elves"@en.
 me:mailbox a am4:BusinessInterface;
     am4:assignedTo me:svc-letter-intake;
@@ -408,33 +420,38 @@ me:mailbox a am4:BusinessInterface;
     arch:inModel m:model;
     arch:inView mv:wish-intake;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "Where every letter to Santa arrives, with or without a stamp."@en;
     skos:prefLabel "North Pole Mailbox"@en.
 me:mia a santa:GiftRecipient;
     am4:composedOf me:chimney-mia;
     am4:qualifiedComposition mr:composition-mia-chimney-mia;
     arch:inModel m:model;
-    arch:inView mv:christmas-eve, mv:wish-intake;
+    arch:inView mv:christmas-eve, mv:feedback, mv:wish-intake;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
     santa:ageYears 5;
     santa:qualifiedWishing mr:wishing-mia-wish-globe, mr:wishing-mia-wish-unicorn;
     santa:wishesFor me:wish-globe, me:wish-unicorn;
+    skos:definition "Writes in crayon. Wants a real unicorn and a snow globe."@en;
     skos:prefLabel "Mia"@en.
 me:mrs-claus a am4:BusinessActor;
     am4:assignedTo me:role-delight-reviewer, me:role-quality-inspector, me:role-wish-evaluator;
+    am4:associatedWith me:app-ledger;
     am4:qualifiedAssignment mr:assignment-mrs-claus-role-delight-reviewer, mr:assignment-mrs-claus-role-quality-inspector, mr:assignment-mrs-claus-role-wish-evaluator;
+    am4:qualifiedAssociation mr:association-mrs-claus-app-ledger;
     arch:inModel m:model;
     arch:inView mv:feedback, mv:wish-intake, mv:workshop;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
     skos:definition "Evaluates wishes, checks quality, and reviews how delighted children were."@en;
     skos:prefLabel "Mrs. Claus"@en.
 me:nice-list a am4:DataObject;
     arch:inModel m:model;
     arch:inView mv:wish-intake;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "The list for 2026: who was nice, who was mostly nice, and who was not."@en;
     skos:prefLabel "Nice List 2026"@en.
 me:north-pole a am4:Location;
     am4:aggregates me:workshop;
@@ -442,7 +459,8 @@ me:north-pole a am4:Location;
     arch:inModel m:model;
     arch:inView mv:workshop;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "Where the whole operation lives. Every direction from here is south."@en;
     skos:prefLabel "North Pole"@en.
 me:note-emma a santa:ThankYouNote;
     arch:inModel m:model;
@@ -671,13 +689,11 @@ me:role-gift-wrapper a am4:Role;
     skos:prefLabel "Gift wrapper"@en.
 me:role-letter-sorter a am4:Role;
     am4:assignedTo me:p-receive;
-    am4:associatedWith me:app-elf-ocr;
     am4:qualifiedAssignment mr:assignment-role-letter-sorter-p-receive;
-    am4:qualifiedAssociation mr:association-role-letter-sorter-app-elf-ocr;
     arch:inModel m:model;
     arch:inView mv:wish-intake;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-25T12:42:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
     skos:prefLabel "Letter sorter"@en.
 me:role-loader a am4:Role;
     am4:assignedTo me:p-load;
@@ -705,45 +721,41 @@ me:role-quality-inspector a am4:Role;
     skos:prefLabel "Quality inspector"@en.
 me:role-sleigh-pilot a am4:Role;
     am4:assignedTo me:p-fly;
-    am4:associatedWith me:app-route-planner;
     am4:qualifiedAssignment mr:assignment-role-sleigh-pilot-p-fly;
-    am4:qualifiedAssociation mr:association-role-sleigh-pilot-app-route-planner;
     arch:inModel m:model;
     arch:inView mv:christmas-eve;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-25T12:42:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
     skos:prefLabel "Sleigh pilot"@en.
 me:role-toy-maker a am4:Role;
     am4:assignedTo me:p-build;
-    am4:associatedWith me:app-workshop-planner;
     am4:qualifiedAssignment mr:assignment-role-toy-maker-p-build;
-    am4:qualifiedAssociation mr:association-role-toy-maker-app-workshop-planner;
     arch:inModel m:model;
     arch:inView mv:workshop;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-25T12:42:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
     skos:prefLabel "Toy maker"@en.
 me:role-wish-evaluator a am4:Role;
     am4:assignedTo me:p-assess, me:p-check-nice, me:p-evaluate;
-    am4:associatedWith me:app-ledger;
     am4:qualifiedAssignment mr:assignment-role-wish-evaluator-p-assess, mr:assignment-role-wish-evaluator-p-check-nice, mr:assignment-role-wish-evaluator-p-evaluate;
-    am4:qualifiedAssociation mr:association-role-wish-evaluator-app-ledger;
     arch:inModel m:model;
     arch:inView mv:wish-intake;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-25T12:42:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
     skos:prefLabel "Wish evaluator"@en.
 me:route a santa:DeliveryRoute;
     arch:inModel m:model;
     arch:inView mv:christmas-eve;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "Follows the night from east to west, which gives the sleigh extra hours of darkness."@en;
     skos:prefLabel "Christmas Eve route, east to west"@en.
 me:route-plan a am4:DataObject;
     arch:inModel m:model;
     arch:inView mv:christmas-eve;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "Every chimney of the night, in the order in which the sleigh reaches it."@en;
     skos:prefLabel "Route plan 2026"@en.
 me:rudolph a santa:Reindeer;
     arch-vis:conceptStyle <element/rudolph/style>;
@@ -771,17 +783,21 @@ me:sleigh a santa:Sleigh;
     arch:inModel m:model;
     arch:inView mv:christmas-eve;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
     santa:harnesses me:comet, me:dasher, me:rudolph;
     santa:qualifiedHarnessing mr:harnessing-sleigh-comet, mr:harnessing-sleigh-dasher, mr:harnessing-sleigh-rudolph;
+    skos:definition "Carries every gift for every chimney in a single night."@en;
     skos:prefLabel "The Sleigh"@en.
 me:sleigh-ground-crew a santa:ElfCrew;
     am4:assignedTo me:role-loader;
+    am4:associatedWith me:app-route-planner;
     am4:qualifiedAssignment mr:assignment-sleigh-ground-crew-role-loader;
+    am4:qualifiedAssociation mr:association-sleigh-ground-crew-app-route-planner;
     arch:inModel m:model;
     arch:inView mv:christmas-eve;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "Loads the sleigh, and looks after the Sleigh Route Planner."@en;
     skos:prefLabel "Sleigh Ground Crew"@en.
 me:st-bike a santa:WorkshopStation;
     am4:assignedTo me:role-toy-maker;
@@ -818,11 +834,14 @@ me:svc-letter-intake a am4:Service;
     skos:prefLabel "Letter intake"@en.
 me:toy-engineering-crew a santa:ElfCrew;
     am4:assignedTo me:role-toy-maker;
+    am4:associatedWith me:app-workshop-planner;
     am4:qualifiedAssignment mr:assignment-toy-engineering-crew-role-toy-maker;
+    am4:qualifiedAssociation mr:association-toy-engineering-crew-app-workshop-planner;
     arch:inModel m:model;
     arch:inView mv:workshop;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "Builds the toys, and looks after the Workshop Planning System."@en;
     skos:prefLabel "Toy Engineering Crew"@en.
 me:verdict-emma a santa:NiceListVerdict;
     arch:inModel m:model;
@@ -857,7 +876,8 @@ me:vs-deliver a am4:ValueStream;
     arch:inModel m:model;
     arch:inView mv:christmas-at-a-glance;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "Brings every gift to the right chimney, all in one night."@en;
     skos:prefLabel "Christmas Eve delivery"@en.
 me:vs-evaluate a am4:ValueStream;
     am4:flowsTo me:vs-make;
@@ -865,13 +885,15 @@ me:vs-evaluate a am4:ValueStream;
     arch:inModel m:model;
     arch:inView mv:christmas-at-a-glance;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "Checks who was nice, and whether the workshop can make what they wish for."@en;
     skos:prefLabel "Wish evaluation"@en.
 me:vs-feedback a am4:ValueStream;
     arch:inModel m:model;
     arch:inView mv:christmas-at-a-glance;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "Finds out how happy the gifts made the children, and what to do better next year."@en;
     skos:prefLabel "Delight and feedback"@en.
 me:vs-gather a am4:ValueStream;
     am4:flowsTo me:vs-evaluate;
@@ -879,7 +901,8 @@ me:vs-gather a am4:ValueStream;
     arch:inModel m:model;
     arch:inView mv:christmas-at-a-glance;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "Collects every letter to Santa and finds the wishes in it."@en;
     skos:prefLabel "Wish gathering"@en.
 me:vs-make a am4:ValueStream;
     am4:flowsTo me:vs-deliver;
@@ -887,7 +910,8 @@ me:vs-make a am4:ValueStream;
     arch:inModel m:model;
     arch:inView mv:christmas-at-a-glance;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "Builds, checks and wraps a gift for each approved wish."@en;
     skos:prefLabel "Toy making"@en.
 me:wish-bike a santa:Wish;
     am4:qualifiedRealization mr:realization-wish-bike-out-emma;
@@ -933,7 +957,8 @@ me:workshop a santa:Workshop;
     arch:inModel m:model;
     arch:inView mv:workshop;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "The building with the bicycle assembly line, the robot lab and the wrapping machine."@en;
     skos:prefLabel "Main Toy Workshop"@en.
 me:wrapping-crew a santa:ElfCrew;
     am4:assignedTo me:role-gift-wrapper;
@@ -941,7 +966,8 @@ me:wrapping-crew a santa:ElfCrew;
     arch:inModel m:model;
     arch:inView mv:workshop;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    skos:definition "Wraps every gift, however round it is."@en;
     skos:prefLabel "Wrapping Crew"@en.
 mr:aggregation-north-pole-workshop a am4:Aggregation;
     arch:inModel m:model;
@@ -1230,37 +1256,29 @@ mr:association-leo-note-leo a am4:Association;
     dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
     rdf:reifies <<( me:leo am4:associatedWith me:note-leo )>>;
     skos:prefLabel "writes"@en.
-mr:association-role-letter-sorter-app-elf-ocr a am4:Association;
+mr:association-letter-room-elves-app-elf-ocr a am4:Association;
     arch:inModel m:model;
-    arch:source me:role-letter-sorter;
+    arch:source me:letter-room-elves;
     arch:target me:app-elf-ocr;
-    dcterms:created "2026-12-25T12:42:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-25T12:42:00.000Z"^^xsd:dateTime;
-    rdf:reifies <<( me:role-letter-sorter am4:associatedWith me:app-elf-ocr )>>;
+    dcterms:created "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    rdf:reifies <<( me:letter-room-elves am4:associatedWith me:app-elf-ocr )>>;
     skos:prefLabel "owns"@en.
-mr:association-role-sleigh-pilot-app-route-planner a am4:Association;
+mr:association-mrs-claus-app-ledger a am4:Association;
     arch:inModel m:model;
-    arch:source me:role-sleigh-pilot;
-    arch:target me:app-route-planner;
-    dcterms:created "2026-12-25T12:42:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-25T12:42:00.000Z"^^xsd:dateTime;
-    rdf:reifies <<( me:role-sleigh-pilot am4:associatedWith me:app-route-planner )>>;
-    skos:prefLabel "owns"@en.
-mr:association-role-toy-maker-app-workshop-planner a am4:Association;
-    arch:inModel m:model;
-    arch:source me:role-toy-maker;
-    arch:target me:app-workshop-planner;
-    dcterms:created "2026-12-25T12:42:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-25T12:42:00.000Z"^^xsd:dateTime;
-    rdf:reifies <<( me:role-toy-maker am4:associatedWith me:app-workshop-planner )>>;
-    skos:prefLabel "owns"@en.
-mr:association-role-wish-evaluator-app-ledger a am4:Association;
-    arch:inModel m:model;
-    arch:source me:role-wish-evaluator;
+    arch:source me:mrs-claus;
     arch:target me:app-ledger;
-    dcterms:created "2026-12-25T12:42:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-25T12:42:00.000Z"^^xsd:dateTime;
-    rdf:reifies <<( me:role-wish-evaluator am4:associatedWith me:app-ledger )>>;
+    dcterms:created "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    rdf:reifies <<( me:mrs-claus am4:associatedWith me:app-ledger )>>;
+    skos:prefLabel "owns"@en.
+mr:association-sleigh-ground-crew-app-route-planner a am4:Association;
+    arch:inModel m:model;
+    arch:source me:sleigh-ground-crew;
+    arch:target me:app-route-planner;
+    dcterms:created "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    rdf:reifies <<( me:sleigh-ground-crew am4:associatedWith me:app-route-planner )>>;
     skos:prefLabel "owns"@en.
 mr:association-sleigh-route a am4:Association;
     arch:inModel m:model;
@@ -1271,6 +1289,14 @@ mr:association-sleigh-route a am4:Association;
     dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
     rdf:reifies <<( me:sleigh am4:associatedWith me:route )>>;
     skos:prefLabel "flies along"@en.
+mr:association-toy-engineering-crew-app-workshop-planner a am4:Association;
+    arch:inModel m:model;
+    arch:source me:toy-engineering-crew;
+    arch:target me:app-workshop-planner;
+    dcterms:created "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
+    rdf:reifies <<( me:toy-engineering-crew am4:associatedWith me:app-workshop-planner )>>;
+    skos:prefLabel "owns"@en.
 mr:composition-emma-chimney-emma a am4:Composition;
     arch:inModel m:model;
     arch:inView mv:christmas-eve;
@@ -1437,19 +1463,19 @@ mr:flow-vs-make-vs-deliver a am4:Flow;
     rdf:reifies <<( me:vs-make am4:flowsTo me:vs-deliver )>>.
 mr:fulfilment-gift-bike-wish-bike a santa:Fulfilment;
     arch:inModel m:model;
-    arch:inView mv:workshop;
+    arch:inView mv:feedback, mv:workshop;
     arch:source me:gift-bike;
     arch:target me:wish-bike;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
     rdf:reifies <<( me:gift-bike santa:fulfils me:wish-bike )>>.
 mr:fulfilment-gift-dino-wish-dino a santa:Fulfilment;
     arch:inModel m:model;
-    arch:inView mv:workshop;
+    arch:inView mv:feedback, mv:workshop;
     arch:source me:gift-dino;
     arch:target me:wish-dino;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
     rdf:reifies <<( me:gift-dino santa:fulfils me:wish-dino )>>.
 mr:fulfilment-gift-globe-wish-globe a santa:Fulfilment;
     arch:inModel m:model;
@@ -1461,11 +1487,11 @@ mr:fulfilment-gift-globe-wish-globe a santa:Fulfilment;
     rdf:reifies <<( me:gift-globe santa:fulfils me:wish-globe )>>.
 mr:fulfilment-gift-plush-wish-unicorn a santa:Fulfilment;
     arch:inModel m:model;
-    arch:inView mv:workshop;
+    arch:inView mv:feedback, mv:workshop;
     arch:source me:gift-plush;
     arch:target me:wish-unicorn;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
     rdf:reifies <<( me:gift-plush santa:fulfils me:wish-unicorn )>>;
     skos:prefLabel "as an agreed substitute"@en.
 mr:gratitude-note-emma-gift-bike a santa:Gratitude;
@@ -1915,19 +1941,19 @@ mr:verdict-verdict-mia-mia a santa:Verdict;
     rdf:reifies <<( me:verdict-mia santa:judges me:mia )>>.
 mr:wishing-emma-wish-bike a santa:Wishing;
     arch:inModel m:model;
-    arch:inView mv:wish-intake;
+    arch:inView mv:feedback, mv:wish-intake;
     arch:source me:emma;
     arch:target me:wish-bike;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
     rdf:reifies <<( me:emma santa:wishesFor me:wish-bike )>>.
 mr:wishing-leo-wish-dino a santa:Wishing;
     arch:inModel m:model;
-    arch:inView mv:wish-intake;
+    arch:inView mv:feedback, mv:wish-intake;
     arch:source me:leo;
     arch:target me:wish-dino;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
     rdf:reifies <<( me:leo santa:wishesFor me:wish-dino )>>.
 mr:wishing-mia-wish-globe a santa:Wishing;
     arch:inModel m:model;
@@ -1939,11 +1965,11 @@ mr:wishing-mia-wish-globe a santa:Wishing;
     rdf:reifies <<( me:mia santa:wishesFor me:wish-globe )>>.
 mr:wishing-mia-wish-unicorn a santa:Wishing;
     arch:inModel m:model;
-    arch:inView mv:wish-intake;
+    arch:inView mv:feedback, mv:wish-intake;
     arch:source me:mia;
     arch:target me:wish-unicorn;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
     rdf:reifies <<( me:mia santa:wishesFor me:wish-unicorn )>>.
 mr:writeaccess-p-evaluate-approved-list a am4:WriteAccess;
     arch:inModel m:model;
@@ -2013,7 +2039,7 @@ mv:feedback a arch:Diagram, arch:View;
     arch:inView mv:christmas-at-a-glance;
     arch:viewConformsToViewpoint santavp:FeedbackLoopViewpoint;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-25T12:42:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-29T02:00:00.000Z"^^xsd:dateTime;
     skos:definition "What comes back after Christmas morning, how delighted each child was, and what changes next year."@en;
     skos:prefLabel "4 Feedback loop"@en.
 mv:wish-intake a arch:Diagram, arch:View;
@@ -3493,11 +3519,11 @@ mv1b3d942b:link-assignment-mrs-claus-role-delight-reviewer a arch-vis:Link;
     arch-vis:target mv1b3d942b:node-role-delight-reviewer;
     arch-vis:view mv:feedback.
 mv1b3d942b:link-assignment-mrs-claus-role-delight-reviewer-point-0 a arch-vis:Point;
-    arch-vis:point-x "675"^^xsd:double;
-    arch-vis:point-y "300"^^xsd:double.
+    arch-vis:point-x "550"^^xsd:double;
+    arch-vis:point-y "200"^^xsd:double.
 mv1b3d942b:link-assignment-mrs-claus-role-delight-reviewer-point-1 a arch-vis:Point;
-    arch-vis:point-x "675"^^xsd:double;
-    arch-vis:point-y "230"^^xsd:double.
+    arch-vis:point-x "600"^^xsd:double;
+    arch-vis:point-y "200"^^xsd:double.
 mv1b3d942b:link-assignment-mrs-claus-role-delight-reviewer-points-0 rdf:first mv1b3d942b:link-assignment-mrs-claus-role-delight-reviewer-point-0;
     rdf:rest mv1b3d942b:link-assignment-mrs-claus-role-delight-reviewer-points-1.
 mv1b3d942b:link-assignment-mrs-claus-role-delight-reviewer-points-1 rdf:first mv1b3d942b:link-assignment-mrs-claus-role-delight-reviewer-point-1;
@@ -3551,11 +3577,11 @@ mv1b3d942b:link-association-emma-note-emma a arch-vis:Link;
     arch-vis:target mv1b3d942b:node-note-emma;
     arch-vis:view mv:feedback.
 mv1b3d942b:link-association-emma-note-emma-point-0 a arch-vis:Point;
-    arch-vis:point-x "150"^^xsd:double;
-    arch-vis:point-y "200"^^xsd:double.
+    arch-vis:point-x "75"^^xsd:double;
+    arch-vis:point-y "420"^^xsd:double.
 mv1b3d942b:link-association-emma-note-emma-point-1 a arch-vis:Point;
-    arch-vis:point-x "200"^^xsd:double;
-    arch-vis:point-y "200"^^xsd:double.
+    arch-vis:point-x "75"^^xsd:double;
+    arch-vis:point-y "360"^^xsd:double.
 mv1b3d942b:link-association-emma-note-emma-points-0 rdf:first mv1b3d942b:link-association-emma-note-emma-point-0;
     rdf:rest mv1b3d942b:link-association-emma-note-emma-points-1.
 mv1b3d942b:link-association-emma-note-emma-points-1 rdf:first mv1b3d942b:link-association-emma-note-emma-point-1;
@@ -3567,11 +3593,11 @@ mv1b3d942b:link-association-leo-note-leo a arch-vis:Link;
     arch-vis:target mv1b3d942b:node-note-leo;
     arch-vis:view mv:feedback.
 mv1b3d942b:link-association-leo-note-leo-point-0 a arch-vis:Point;
-    arch-vis:point-x "150"^^xsd:double;
-    arch-vis:point-y "330"^^xsd:double.
+    arch-vis:point-x "475"^^xsd:double;
+    arch-vis:point-y "420"^^xsd:double.
 mv1b3d942b:link-association-leo-note-leo-point-1 a arch-vis:Point;
-    arch-vis:point-x "200"^^xsd:double;
-    arch-vis:point-y "330"^^xsd:double.
+    arch-vis:point-x "475"^^xsd:double;
+    arch-vis:point-y "360"^^xsd:double.
 mv1b3d942b:link-association-leo-note-leo-points-0 rdf:first mv1b3d942b:link-association-leo-note-leo-point-0;
     rdf:rest mv1b3d942b:link-association-leo-note-leo-points-1.
 mv1b3d942b:link-association-leo-note-leo-points-1 rdf:first mv1b3d942b:link-association-leo-note-leo-point-1;
@@ -3592,6 +3618,54 @@ mv1b3d942b:link-flow-p-review-p-evaluate-points-0 rdf:first mv1b3d942b:link-flow
     rdf:rest mv1b3d942b:link-flow-p-review-p-evaluate-points-1.
 mv1b3d942b:link-flow-p-review-p-evaluate-points-1 rdf:first mv1b3d942b:link-flow-p-review-p-evaluate-point-1;
     rdf:rest rdf:nil.
+mv1b3d942b:link-fulfilment-gift-bike-wish-bike a arch-vis:Link;
+    arch-vis:archRelationship mr:fulfilment-gift-bike-wish-bike;
+    arch-vis:points mv1b3d942b:link-fulfilment-gift-bike-wish-bike-points-0;
+    arch-vis:source mv1b3d942b:node-gift-bike;
+    arch-vis:target mv1b3d942b:node-wish-bike;
+    arch-vis:view mv:feedback.
+mv1b3d942b:link-fulfilment-gift-bike-wish-bike-point-0 a arch-vis:Point;
+    arch-vis:point-x "275"^^xsd:double;
+    arch-vis:point-y "360"^^xsd:double.
+mv1b3d942b:link-fulfilment-gift-bike-wish-bike-point-1 a arch-vis:Point;
+    arch-vis:point-x "275"^^xsd:double;
+    arch-vis:point-y "420"^^xsd:double.
+mv1b3d942b:link-fulfilment-gift-bike-wish-bike-points-0 rdf:first mv1b3d942b:link-fulfilment-gift-bike-wish-bike-point-0;
+    rdf:rest mv1b3d942b:link-fulfilment-gift-bike-wish-bike-points-1.
+mv1b3d942b:link-fulfilment-gift-bike-wish-bike-points-1 rdf:first mv1b3d942b:link-fulfilment-gift-bike-wish-bike-point-1;
+    rdf:rest rdf:nil.
+mv1b3d942b:link-fulfilment-gift-dino-wish-dino a arch-vis:Link;
+    arch-vis:archRelationship mr:fulfilment-gift-dino-wish-dino;
+    arch-vis:points mv1b3d942b:link-fulfilment-gift-dino-wish-dino-points-0;
+    arch-vis:source mv1b3d942b:node-gift-dino;
+    arch-vis:target mv1b3d942b:node-wish-dino;
+    arch-vis:view mv:feedback.
+mv1b3d942b:link-fulfilment-gift-dino-wish-dino-point-0 a arch-vis:Point;
+    arch-vis:point-x "675"^^xsd:double;
+    arch-vis:point-y "360"^^xsd:double.
+mv1b3d942b:link-fulfilment-gift-dino-wish-dino-point-1 a arch-vis:Point;
+    arch-vis:point-x "675"^^xsd:double;
+    arch-vis:point-y "420"^^xsd:double.
+mv1b3d942b:link-fulfilment-gift-dino-wish-dino-points-0 rdf:first mv1b3d942b:link-fulfilment-gift-dino-wish-dino-point-0;
+    rdf:rest mv1b3d942b:link-fulfilment-gift-dino-wish-dino-points-1.
+mv1b3d942b:link-fulfilment-gift-dino-wish-dino-points-1 rdf:first mv1b3d942b:link-fulfilment-gift-dino-wish-dino-point-1;
+    rdf:rest rdf:nil.
+mv1b3d942b:link-fulfilment-gift-plush-wish-unicorn a arch-vis:Link;
+    arch-vis:archRelationship mr:fulfilment-gift-plush-wish-unicorn;
+    arch-vis:points mv1b3d942b:link-fulfilment-gift-plush-wish-unicorn-points-0;
+    arch-vis:source mv1b3d942b:node-gift-plush;
+    arch-vis:target mv1b3d942b:node-wish-unicorn;
+    arch-vis:view mv:feedback.
+mv1b3d942b:link-fulfilment-gift-plush-wish-unicorn-point-0 a arch-vis:Point;
+    arch-vis:point-x "1095"^^xsd:double;
+    arch-vis:point-y "360"^^xsd:double.
+mv1b3d942b:link-fulfilment-gift-plush-wish-unicorn-point-1 a arch-vis:Point;
+    arch-vis:point-x "1095"^^xsd:double;
+    arch-vis:point-y "420"^^xsd:double.
+mv1b3d942b:link-fulfilment-gift-plush-wish-unicorn-points-0 rdf:first mv1b3d942b:link-fulfilment-gift-plush-wish-unicorn-point-0;
+    rdf:rest mv1b3d942b:link-fulfilment-gift-plush-wish-unicorn-points-1.
+mv1b3d942b:link-fulfilment-gift-plush-wish-unicorn-points-1 rdf:first mv1b3d942b:link-fulfilment-gift-plush-wish-unicorn-point-1;
+    rdf:rest rdf:nil.
 mv1b3d942b:link-fun-say-elf a arch-vis:Link;
     arch-vis:inOverlay <overlay/sticker-book>;
     arch-vis:points mv1b3d942b:link-fun-say-elf-points-0;
@@ -3599,11 +3673,11 @@ mv1b3d942b:link-fun-say-elf a arch-vis:Link;
     arch-vis:target mv1b3d942b:node-fun-elf;
     arch-vis:view mv:feedback.
 mv1b3d942b:link-fun-say-elf-point-0 a arch-vis:Point;
-    arch-vis:point-x "-122"^^xsd:double;
-    arch-vis:point-y "526"^^xsd:double.
+    arch-vis:point-x "85"^^xsd:double;
+    arch-vis:point-y "551"^^xsd:double.
 mv1b3d942b:link-fun-say-elf-point-1 a arch-vis:Point;
-    arch-vis:point-x "-119"^^xsd:double;
-    arch-vis:point-y "560"^^xsd:double.
+    arch-vis:point-x "85"^^xsd:double;
+    arch-vis:point-y "575"^^xsd:double.
 mv1b3d942b:link-fun-say-elf-points-0 rdf:first mv1b3d942b:link-fun-say-elf-point-0;
     rdf:rest mv1b3d942b:link-fun-say-elf-points-1.
 mv1b3d942b:link-fun-say-elf-points-1 rdf:first mv1b3d942b:link-fun-say-elf-point-1;
@@ -3616,10 +3690,10 @@ mv1b3d942b:link-fun-say-mrs a arch-vis:Link;
     arch-vis:view mv:feedback.
 mv1b3d942b:link-fun-say-mrs-point-0 a arch-vis:Point;
     arch-vis:point-x "1122"^^xsd:double;
-    arch-vis:point-y "124"^^xsd:double.
+    arch-vis:point-y "-16"^^xsd:double.
 mv1b3d942b:link-fun-say-mrs-point-1 a arch-vis:Point;
     arch-vis:point-x "1120"^^xsd:double;
-    arch-vis:point-y "150"^^xsd:double.
+    arch-vis:point-y "10"^^xsd:double.
 mv1b3d942b:link-fun-say-mrs-points-0 rdf:first mv1b3d942b:link-fun-say-mrs-point-0;
     rdf:rest mv1b3d942b:link-fun-say-mrs-points-1.
 mv1b3d942b:link-fun-say-mrs-points-1 rdf:first mv1b3d942b:link-fun-say-mrs-point-1;
@@ -3631,11 +3705,11 @@ mv1b3d942b:link-gratitude-note-emma-gift-bike a arch-vis:Link;
     arch-vis:target mv1b3d942b:node-gift-bike;
     arch-vis:view mv:feedback.
 mv1b3d942b:link-gratitude-note-emma-gift-bike-point-0 a arch-vis:Point;
-    arch-vis:point-x "350"^^xsd:double;
-    arch-vis:point-y "200"^^xsd:double.
+    arch-vis:point-x "150"^^xsd:double;
+    arch-vis:point-y "330"^^xsd:double.
 mv1b3d942b:link-gratitude-note-emma-gift-bike-point-1 a arch-vis:Point;
-    arch-vis:point-x "400"^^xsd:double;
-    arch-vis:point-y "200"^^xsd:double.
+    arch-vis:point-x "200"^^xsd:double;
+    arch-vis:point-y "330"^^xsd:double.
 mv1b3d942b:link-gratitude-note-emma-gift-bike-points-0 rdf:first mv1b3d942b:link-gratitude-note-emma-gift-bike-point-0;
     rdf:rest mv1b3d942b:link-gratitude-note-emma-gift-bike-points-1.
 mv1b3d942b:link-gratitude-note-emma-gift-bike-points-1 rdf:first mv1b3d942b:link-gratitude-note-emma-gift-bike-point-1;
@@ -3647,10 +3721,10 @@ mv1b3d942b:link-gratitude-note-leo-gift-dino a arch-vis:Link;
     arch-vis:target mv1b3d942b:node-gift-dino;
     arch-vis:view mv:feedback.
 mv1b3d942b:link-gratitude-note-leo-gift-dino-point-0 a arch-vis:Point;
-    arch-vis:point-x "350"^^xsd:double;
+    arch-vis:point-x "550"^^xsd:double;
     arch-vis:point-y "330"^^xsd:double.
 mv1b3d942b:link-gratitude-note-leo-gift-dino-point-1 a arch-vis:Point;
-    arch-vis:point-x "400"^^xsd:double;
+    arch-vis:point-x "600"^^xsd:double;
     arch-vis:point-y "330"^^xsd:double.
 mv1b3d942b:link-gratitude-note-leo-gift-dino-points-0 rdf:first mv1b3d942b:link-gratitude-note-leo-gift-dino-point-0;
     rdf:rest mv1b3d942b:link-gratitude-note-leo-gift-dino-points-1.
@@ -3663,11 +3737,11 @@ mv1b3d942b:link-influence-assess-unicorn-wish-unicorn a arch-vis:Link;
     arch-vis:target mv1b3d942b:node-wish-unicorn;
     arch-vis:view mv:feedback.
 mv1b3d942b:link-influence-assess-unicorn-wish-unicorn-point-0 a arch-vis:Point;
-    arch-vis:point-x "644"^^xsd:double;
-    arch-vis:point-y "580"^^xsd:double.
+    arch-vis:point-x "945"^^xsd:double;
+    arch-vis:point-y "540"^^xsd:double.
 mv1b3d942b:link-influence-assess-unicorn-wish-unicorn-point-1 a arch-vis:Point;
-    arch-vis:point-x "526"^^xsd:double;
-    arch-vis:point-y "510"^^xsd:double.
+    arch-vis:point-x "1045"^^xsd:double;
+    arch-vis:point-y "480"^^xsd:double.
 mv1b3d942b:link-influence-assess-unicorn-wish-unicorn-points-0 rdf:first mv1b3d942b:link-influence-assess-unicorn-wish-unicorn-point-0;
     rdf:rest mv1b3d942b:link-influence-assess-unicorn-wish-unicorn-points-1.
 mv1b3d942b:link-influence-assess-unicorn-wish-unicorn-points-1 rdf:first mv1b3d942b:link-influence-assess-unicorn-wish-unicorn-point-1;
@@ -3679,11 +3753,11 @@ mv1b3d942b:link-influence-out-mia-assess-unicorn a arch-vis:Link;
     arch-vis:target mv1b3d942b:node-assess-unicorn;
     arch-vis:view mv:feedback.
 mv1b3d942b:link-influence-out-mia-assess-unicorn-point-0 a arch-vis:Point;
-    arch-vis:point-x "550"^^xsd:double;
-    arch-vis:point-y "610"^^xsd:double.
+    arch-vis:point-x "1020"^^xsd:double;
+    arch-vis:point-y "570"^^xsd:double.
 mv1b3d942b:link-influence-out-mia-assess-unicorn-point-1 a arch-vis:Point;
-    arch-vis:point-x "620"^^xsd:double;
-    arch-vis:point-y "610"^^xsd:double.
+    arch-vis:point-x "970"^^xsd:double;
+    arch-vis:point-y "570"^^xsd:double.
 mv1b3d942b:link-influence-out-mia-assess-unicorn-points-0 rdf:first mv1b3d942b:link-influence-out-mia-assess-unicorn-point-0;
     rdf:rest mv1b3d942b:link-influence-out-mia-assess-unicorn-points-1.
 mv1b3d942b:link-influence-out-mia-assess-unicorn-points-1 rdf:first mv1b3d942b:link-influence-out-mia-assess-unicorn-point-1;
@@ -3695,11 +3769,11 @@ mv1b3d942b:link-plush-lesson a arch-vis:Link;
     arch-vis:target mv1b3d942b:node-out-mia;
     arch-vis:view mv:feedback.
 mv1b3d942b:link-plush-lesson-point-0 a arch-vis:Point;
-    arch-vis:point-x "684"^^xsd:double;
-    arch-vis:point-y "700"^^xsd:double.
+    arch-vis:point-x "1135"^^xsd:double;
+    arch-vis:point-y "665"^^xsd:double.
 mv1b3d942b:link-plush-lesson-point-1 a arch-vis:Point;
-    arch-vis:point-x "545"^^xsd:double;
-    arch-vis:point-y "640"^^xsd:double.
+    arch-vis:point-x "1135"^^xsd:double;
+    arch-vis:point-y "600"^^xsd:double.
 mv1b3d942b:link-plush-lesson-points-0 rdf:first mv1b3d942b:link-plush-lesson-point-0;
     rdf:rest mv1b3d942b:link-plush-lesson-points-1.
 mv1b3d942b:link-plush-lesson-points-1 rdf:first mv1b3d942b:link-plush-lesson-point-1;
@@ -3711,14 +3785,24 @@ mv1b3d942b:link-readaccess-p-collect-note-emma a arch-vis:Link;
     arch-vis:target mv1b3d942b:node-note-emma;
     arch-vis:view mv:feedback.
 mv1b3d942b:link-readaccess-p-collect-note-emma-point-0 a arch-vis:Point;
-    arch-vis:point-x "275"^^xsd:double;
+    arch-vis:point-x "240"^^xsd:double;
     arch-vis:point-y "100"^^xsd:double.
 mv1b3d942b:link-readaccess-p-collect-note-emma-point-1 a arch-vis:Point;
-    arch-vis:point-x "275"^^xsd:double;
-    arch-vis:point-y "170"^^xsd:double.
+    arch-vis:point-x "240"^^xsd:double;
+    arch-vis:point-y "265"^^xsd:double.
+mv1b3d942b:link-readaccess-p-collect-note-emma-point-2 a arch-vis:Point;
+    arch-vis:point-x "75"^^xsd:double;
+    arch-vis:point-y "265"^^xsd:double.
+mv1b3d942b:link-readaccess-p-collect-note-emma-point-3 a arch-vis:Point;
+    arch-vis:point-x "75"^^xsd:double;
+    arch-vis:point-y "300"^^xsd:double.
 mv1b3d942b:link-readaccess-p-collect-note-emma-points-0 rdf:first mv1b3d942b:link-readaccess-p-collect-note-emma-point-0;
     rdf:rest mv1b3d942b:link-readaccess-p-collect-note-emma-points-1.
 mv1b3d942b:link-readaccess-p-collect-note-emma-points-1 rdf:first mv1b3d942b:link-readaccess-p-collect-note-emma-point-1;
+    rdf:rest mv1b3d942b:link-readaccess-p-collect-note-emma-points-2.
+mv1b3d942b:link-readaccess-p-collect-note-emma-points-2 rdf:first mv1b3d942b:link-readaccess-p-collect-note-emma-point-2;
+    rdf:rest mv1b3d942b:link-readaccess-p-collect-note-emma-points-3.
+mv1b3d942b:link-readaccess-p-collect-note-emma-points-3 rdf:first mv1b3d942b:link-readaccess-p-collect-note-emma-point-3;
     rdf:rest rdf:nil.
 mv1b3d942b:link-readaccess-p-collect-note-leo a arch-vis:Link;
     arch-vis:archRelationship mr:readaccess-p-collect-note-leo;
@@ -3727,17 +3811,17 @@ mv1b3d942b:link-readaccess-p-collect-note-leo a arch-vis:Link;
     arch-vis:target mv1b3d942b:node-note-leo;
     arch-vis:view mv:feedback.
 mv1b3d942b:link-readaccess-p-collect-note-leo-point-0 a arch-vis:Point;
-    arch-vis:point-x "200"^^xsd:double;
-    arch-vis:point-y "88"^^xsd:double.
+    arch-vis:point-x "275"^^xsd:double;
+    arch-vis:point-y "100"^^xsd:double.
 mv1b3d942b:link-readaccess-p-collect-note-leo-point-1 a arch-vis:Point;
-    arch-vis:point-x "178"^^xsd:double;
-    arch-vis:point-y "88"^^xsd:double.
+    arch-vis:point-x "275"^^xsd:double;
+    arch-vis:point-y "265"^^xsd:double.
 mv1b3d942b:link-readaccess-p-collect-note-leo-point-2 a arch-vis:Point;
-    arch-vis:point-x "178"^^xsd:double;
-    arch-vis:point-y "345"^^xsd:double.
+    arch-vis:point-x "475"^^xsd:double;
+    arch-vis:point-y "265"^^xsd:double.
 mv1b3d942b:link-readaccess-p-collect-note-leo-point-3 a arch-vis:Point;
-    arch-vis:point-x "200"^^xsd:double;
-    arch-vis:point-y "345"^^xsd:double.
+    arch-vis:point-x "475"^^xsd:double;
+    arch-vis:point-y "300"^^xsd:double.
 mv1b3d942b:link-readaccess-p-collect-note-leo-points-0 rdf:first mv1b3d942b:link-readaccess-p-collect-note-leo-point-0;
     rdf:rest mv1b3d942b:link-readaccess-p-collect-note-leo-points-1.
 mv1b3d942b:link-readaccess-p-collect-note-leo-points-1 rdf:first mv1b3d942b:link-readaccess-p-collect-note-leo-point-1;
@@ -3753,14 +3837,24 @@ mv1b3d942b:link-realization-out-emma-goal-delight a arch-vis:Link;
     arch-vis:target mv1b3d942b:node-goal-delight;
     arch-vis:view mv:feedback.
 mv1b3d942b:link-realization-out-emma-goal-delight-point-0 a arch-vis:Point;
-    arch-vis:point-x "119"^^xsd:double;
-    arch-vis:point-y "640"^^xsd:double.
+    arch-vis:point-x "275"^^xsd:double;
+    arch-vis:point-y "600"^^xsd:double.
 mv1b3d942b:link-realization-out-emma-goal-delight-point-1 a arch-vis:Point;
-    arch-vis:point-x "223"^^xsd:double;
-    arch-vis:point-y "710"^^xsd:double.
+    arch-vis:point-x "275"^^xsd:double;
+    arch-vis:point-y "630"^^xsd:double.
+mv1b3d942b:link-realization-out-emma-goal-delight-point-2 a arch-vis:Point;
+    arch-vis:point-x "615"^^xsd:double;
+    arch-vis:point-y "630"^^xsd:double.
+mv1b3d942b:link-realization-out-emma-goal-delight-point-3 a arch-vis:Point;
+    arch-vis:point-x "615"^^xsd:double;
+    arch-vis:point-y "660"^^xsd:double.
 mv1b3d942b:link-realization-out-emma-goal-delight-points-0 rdf:first mv1b3d942b:link-realization-out-emma-goal-delight-point-0;
     rdf:rest mv1b3d942b:link-realization-out-emma-goal-delight-points-1.
 mv1b3d942b:link-realization-out-emma-goal-delight-points-1 rdf:first mv1b3d942b:link-realization-out-emma-goal-delight-point-1;
+    rdf:rest mv1b3d942b:link-realization-out-emma-goal-delight-points-2.
+mv1b3d942b:link-realization-out-emma-goal-delight-points-2 rdf:first mv1b3d942b:link-realization-out-emma-goal-delight-point-2;
+    rdf:rest mv1b3d942b:link-realization-out-emma-goal-delight-points-3.
+mv1b3d942b:link-realization-out-emma-goal-delight-points-3 rdf:first mv1b3d942b:link-realization-out-emma-goal-delight-point-3;
     rdf:rest rdf:nil.
 mv1b3d942b:link-realization-out-leo-goal-delight a arch-vis:Link;
     arch-vis:archRelationship mr:realization-out-leo-goal-delight;
@@ -3769,11 +3863,11 @@ mv1b3d942b:link-realization-out-leo-goal-delight a arch-vis:Link;
     arch-vis:target mv1b3d942b:node-goal-delight;
     arch-vis:view mv:feedback.
 mv1b3d942b:link-realization-out-leo-goal-delight-point-0 a arch-vis:Point;
-    arch-vis:point-x "275"^^xsd:double;
-    arch-vis:point-y "640"^^xsd:double.
+    arch-vis:point-x "675"^^xsd:double;
+    arch-vis:point-y "600"^^xsd:double.
 mv1b3d942b:link-realization-out-leo-goal-delight-point-1 a arch-vis:Point;
-    arch-vis:point-x "275"^^xsd:double;
-    arch-vis:point-y "710"^^xsd:double.
+    arch-vis:point-x "675"^^xsd:double;
+    arch-vis:point-y "660"^^xsd:double.
 mv1b3d942b:link-realization-out-leo-goal-delight-points-0 rdf:first mv1b3d942b:link-realization-out-leo-goal-delight-point-0;
     rdf:rest mv1b3d942b:link-realization-out-leo-goal-delight-points-1.
 mv1b3d942b:link-realization-out-leo-goal-delight-points-1 rdf:first mv1b3d942b:link-realization-out-leo-goal-delight-point-1;
@@ -3785,14 +3879,24 @@ mv1b3d942b:link-realization-out-mia-goal-delight a arch-vis:Link;
     arch-vis:target mv1b3d942b:node-goal-delight;
     arch-vis:view mv:feedback.
 mv1b3d942b:link-realization-out-mia-goal-delight-point-0 a arch-vis:Point;
-    arch-vis:point-x "431"^^xsd:double;
-    arch-vis:point-y "640"^^xsd:double.
+    arch-vis:point-x "1095"^^xsd:double;
+    arch-vis:point-y "600"^^xsd:double.
 mv1b3d942b:link-realization-out-mia-goal-delight-point-1 a arch-vis:Point;
-    arch-vis:point-x "327"^^xsd:double;
-    arch-vis:point-y "710"^^xsd:double.
+    arch-vis:point-x "1095"^^xsd:double;
+    arch-vis:point-y "630"^^xsd:double.
+mv1b3d942b:link-realization-out-mia-goal-delight-point-2 a arch-vis:Point;
+    arch-vis:point-x "735"^^xsd:double;
+    arch-vis:point-y "630"^^xsd:double.
+mv1b3d942b:link-realization-out-mia-goal-delight-point-3 a arch-vis:Point;
+    arch-vis:point-x "735"^^xsd:double;
+    arch-vis:point-y "660"^^xsd:double.
 mv1b3d942b:link-realization-out-mia-goal-delight-points-0 rdf:first mv1b3d942b:link-realization-out-mia-goal-delight-point-0;
     rdf:rest mv1b3d942b:link-realization-out-mia-goal-delight-points-1.
 mv1b3d942b:link-realization-out-mia-goal-delight-points-1 rdf:first mv1b3d942b:link-realization-out-mia-goal-delight-point-1;
+    rdf:rest mv1b3d942b:link-realization-out-mia-goal-delight-points-2.
+mv1b3d942b:link-realization-out-mia-goal-delight-points-2 rdf:first mv1b3d942b:link-realization-out-mia-goal-delight-point-2;
+    rdf:rest mv1b3d942b:link-realization-out-mia-goal-delight-points-3.
+mv1b3d942b:link-realization-out-mia-goal-delight-points-3 rdf:first mv1b3d942b:link-realization-out-mia-goal-delight-point-3;
     rdf:rest rdf:nil.
 mv1b3d942b:link-realization-wish-bike-out-emma a arch-vis:Link;
     arch-vis:archRelationship mr:realization-wish-bike-out-emma;
@@ -3801,11 +3905,11 @@ mv1b3d942b:link-realization-wish-bike-out-emma a arch-vis:Link;
     arch-vis:target mv1b3d942b:node-out-emma;
     arch-vis:view mv:feedback.
 mv1b3d942b:link-realization-wish-bike-out-emma-point-0 a arch-vis:Point;
-    arch-vis:point-x "75"^^xsd:double;
-    arch-vis:point-y "510"^^xsd:double.
+    arch-vis:point-x "275"^^xsd:double;
+    arch-vis:point-y "480"^^xsd:double.
 mv1b3d942b:link-realization-wish-bike-out-emma-point-1 a arch-vis:Point;
-    arch-vis:point-x "75"^^xsd:double;
-    arch-vis:point-y "580"^^xsd:double.
+    arch-vis:point-x "275"^^xsd:double;
+    arch-vis:point-y "540"^^xsd:double.
 mv1b3d942b:link-realization-wish-bike-out-emma-points-0 rdf:first mv1b3d942b:link-realization-wish-bike-out-emma-point-0;
     rdf:rest mv1b3d942b:link-realization-wish-bike-out-emma-points-1.
 mv1b3d942b:link-realization-wish-bike-out-emma-points-1 rdf:first mv1b3d942b:link-realization-wish-bike-out-emma-point-1;
@@ -3817,11 +3921,11 @@ mv1b3d942b:link-realization-wish-dino-out-leo a arch-vis:Link;
     arch-vis:target mv1b3d942b:node-out-leo;
     arch-vis:view mv:feedback.
 mv1b3d942b:link-realization-wish-dino-out-leo-point-0 a arch-vis:Point;
-    arch-vis:point-x "275"^^xsd:double;
-    arch-vis:point-y "510"^^xsd:double.
+    arch-vis:point-x "675"^^xsd:double;
+    arch-vis:point-y "480"^^xsd:double.
 mv1b3d942b:link-realization-wish-dino-out-leo-point-1 a arch-vis:Point;
-    arch-vis:point-x "275"^^xsd:double;
-    arch-vis:point-y "580"^^xsd:double.
+    arch-vis:point-x "675"^^xsd:double;
+    arch-vis:point-y "540"^^xsd:double.
 mv1b3d942b:link-realization-wish-dino-out-leo-points-0 rdf:first mv1b3d942b:link-realization-wish-dino-out-leo-point-0;
     rdf:rest mv1b3d942b:link-realization-wish-dino-out-leo-points-1.
 mv1b3d942b:link-realization-wish-dino-out-leo-points-1 rdf:first mv1b3d942b:link-realization-wish-dino-out-leo-point-1;
@@ -3833,11 +3937,11 @@ mv1b3d942b:link-realization-wish-unicorn-out-mia a arch-vis:Link;
     arch-vis:target mv1b3d942b:node-out-mia;
     arch-vis:view mv:feedback.
 mv1b3d942b:link-realization-wish-unicorn-out-mia-point-0 a arch-vis:Point;
-    arch-vis:point-x "475"^^xsd:double;
-    arch-vis:point-y "510"^^xsd:double.
+    arch-vis:point-x "1095"^^xsd:double;
+    arch-vis:point-y "480"^^xsd:double.
 mv1b3d942b:link-realization-wish-unicorn-out-mia-point-1 a arch-vis:Point;
-    arch-vis:point-x "475"^^xsd:double;
-    arch-vis:point-y "580"^^xsd:double.
+    arch-vis:point-x "1095"^^xsd:double;
+    arch-vis:point-y "540"^^xsd:double.
 mv1b3d942b:link-realization-wish-unicorn-out-mia-points-0 rdf:first mv1b3d942b:link-realization-wish-unicorn-out-mia-point-0;
     rdf:rest mv1b3d942b:link-realization-wish-unicorn-out-mia-points-1.
 mv1b3d942b:link-realization-wish-unicorn-out-mia-points-1 rdf:first mv1b3d942b:link-realization-wish-unicorn-out-mia-point-1;
@@ -3874,6 +3978,54 @@ mv1b3d942b:link-triggering-p-collect-p-review-points-0 rdf:first mv1b3d942b:link
     rdf:rest mv1b3d942b:link-triggering-p-collect-p-review-points-1.
 mv1b3d942b:link-triggering-p-collect-p-review-points-1 rdf:first mv1b3d942b:link-triggering-p-collect-p-review-point-1;
     rdf:rest rdf:nil.
+mv1b3d942b:link-wishing-emma-wish-bike a arch-vis:Link;
+    arch-vis:archRelationship mr:wishing-emma-wish-bike;
+    arch-vis:points mv1b3d942b:link-wishing-emma-wish-bike-points-0;
+    arch-vis:source mv1b3d942b:node-emma;
+    arch-vis:target mv1b3d942b:node-wish-bike;
+    arch-vis:view mv:feedback.
+mv1b3d942b:link-wishing-emma-wish-bike-point-0 a arch-vis:Point;
+    arch-vis:point-x "150"^^xsd:double;
+    arch-vis:point-y "450"^^xsd:double.
+mv1b3d942b:link-wishing-emma-wish-bike-point-1 a arch-vis:Point;
+    arch-vis:point-x "175"^^xsd:double;
+    arch-vis:point-y "450"^^xsd:double.
+mv1b3d942b:link-wishing-emma-wish-bike-points-0 rdf:first mv1b3d942b:link-wishing-emma-wish-bike-point-0;
+    rdf:rest mv1b3d942b:link-wishing-emma-wish-bike-points-1.
+mv1b3d942b:link-wishing-emma-wish-bike-points-1 rdf:first mv1b3d942b:link-wishing-emma-wish-bike-point-1;
+    rdf:rest rdf:nil.
+mv1b3d942b:link-wishing-leo-wish-dino a arch-vis:Link;
+    arch-vis:archRelationship mr:wishing-leo-wish-dino;
+    arch-vis:points mv1b3d942b:link-wishing-leo-wish-dino-points-0;
+    arch-vis:source mv1b3d942b:node-leo;
+    arch-vis:target mv1b3d942b:node-wish-dino;
+    arch-vis:view mv:feedback.
+mv1b3d942b:link-wishing-leo-wish-dino-point-0 a arch-vis:Point;
+    arch-vis:point-x "550"^^xsd:double;
+    arch-vis:point-y "450"^^xsd:double.
+mv1b3d942b:link-wishing-leo-wish-dino-point-1 a arch-vis:Point;
+    arch-vis:point-x "575"^^xsd:double;
+    arch-vis:point-y "450"^^xsd:double.
+mv1b3d942b:link-wishing-leo-wish-dino-points-0 rdf:first mv1b3d942b:link-wishing-leo-wish-dino-point-0;
+    rdf:rest mv1b3d942b:link-wishing-leo-wish-dino-points-1.
+mv1b3d942b:link-wishing-leo-wish-dino-points-1 rdf:first mv1b3d942b:link-wishing-leo-wish-dino-point-1;
+    rdf:rest rdf:nil.
+mv1b3d942b:link-wishing-mia-wish-unicorn a arch-vis:Link;
+    arch-vis:archRelationship mr:wishing-mia-wish-unicorn;
+    arch-vis:points mv1b3d942b:link-wishing-mia-wish-unicorn-points-0;
+    arch-vis:source mv1b3d942b:node-mia;
+    arch-vis:target mv1b3d942b:node-wish-unicorn;
+    arch-vis:view mv:feedback.
+mv1b3d942b:link-wishing-mia-wish-unicorn-point-0 a arch-vis:Point;
+    arch-vis:point-x "970"^^xsd:double;
+    arch-vis:point-y "450"^^xsd:double.
+mv1b3d942b:link-wishing-mia-wish-unicorn-point-1 a arch-vis:Point;
+    arch-vis:point-x "995"^^xsd:double;
+    arch-vis:point-y "450"^^xsd:double.
+mv1b3d942b:link-wishing-mia-wish-unicorn-points-0 rdf:first mv1b3d942b:link-wishing-mia-wish-unicorn-point-0;
+    rdf:rest mv1b3d942b:link-wishing-mia-wish-unicorn-points-1.
+mv1b3d942b:link-wishing-mia-wish-unicorn-points-1 rdf:first mv1b3d942b:link-wishing-mia-wish-unicorn-point-1;
+    rdf:rest rdf:nil.
 mv1b3d942b:link-writeaccess-p-review-lessons a arch-vis:Link;
     arch-vis:archRelationship mr:writeaccess-p-review-lessons;
     arch-vis:points mv1b3d942b:link-writeaccess-p-review-lessons-points-0;
@@ -3894,15 +4046,18 @@ mv1b3d942b:node-assess-unicorn a arch-vis:ArchNode;
     arch-vis:archElement me:assess-unicorn;
     arch-vis:bounds-h "60"^^xsd:double;
     arch-vis:bounds-w "150"^^xsd:double;
-    arch-vis:bounds-x "620"^^xsd:double;
-    arch-vis:bounds-y "580"^^xsd:double;
+    arch-vis:bounds-x "820"^^xsd:double;
+    arch-vis:bounds-y "540"^^xsd:double;
+    arch-vis:style mv1b3d942b:node-assess-unicorn-style;
     arch-vis:view mv:feedback.
+mv1b3d942b:node-assess-unicorn-style a arch-vis:Style;
+    arch-vis:basedOn <styleset/north-pole-house-styles/style/coal>.
 mv1b3d942b:node-emma a arch-vis:ArchNode;
     arch-vis:archElement me:emma;
     arch-vis:bounds-h "60"^^xsd:double;
     arch-vis:bounds-w "150"^^xsd:double;
     arch-vis:bounds-x "0"^^xsd:double;
-    arch-vis:bounds-y "170"^^xsd:double;
+    arch-vis:bounds-y "420"^^xsd:double;
     arch-vis:view mv:feedback.
 mv1b3d942b:node-ev-morning a arch-vis:ArchNode;
     arch-vis:archElement me:ev-morning;
@@ -3914,8 +4069,8 @@ mv1b3d942b:node-ev-morning a arch-vis:ArchNode;
 mv1b3d942b:node-fun-card a arch-vis:ContainerNode;
     arch-vis:bounds-h "160.0"^^xsd:double;
     arch-vis:bounds-w "200.0"^^xsd:double;
-    arch-vis:bounds-x "1010"^^xsd:double;
-    arch-vis:bounds-y "430"^^xsd:double;
+    arch-vis:bounds-x "-225"^^xsd:double;
+    arch-vis:bounds-y "250"^^xsd:double;
     arch-vis:inOverlay <overlay/sticker-book>;
     arch-vis:style mv1b3d942b:node-fun-card-style;
     arch-vis:view mv:feedback.
@@ -3928,8 +4083,8 @@ mv1b3d942b:node-fun-card-style a arch-vis:Style;
 mv1b3d942b:node-fun-elf a arch-vis:ContainerNode;
     arch-vis:bounds-h "178.0"^^xsd:double;
     arch-vis:bounds-w "140.0"^^xsd:double;
-    arch-vis:bounds-x "-180"^^xsd:double;
-    arch-vis:bounds-y "560"^^xsd:double;
+    arch-vis:bounds-x "15"^^xsd:double;
+    arch-vis:bounds-y "575"^^xsd:double;
     arch-vis:inOverlay <overlay/sticker-book>;
     arch-vis:style mv1b3d942b:node-fun-elf-style;
     arch-vis:view mv:feedback.
@@ -3942,8 +4097,8 @@ mv1b3d942b:node-fun-elf-style a arch-vis:Style;
 mv1b3d942b:node-fun-flakes a arch-vis:ContainerNode;
     arch-vis:bounds-h "120.0"^^xsd:double;
     arch-vis:bounds-w "160.0"^^xsd:double;
-    arch-vis:bounds-x "800"^^xsd:double;
-    arch-vis:bounds-y "280"^^xsd:double;
+    arch-vis:bounds-x "5"^^xsd:double;
+    arch-vis:bounds-y "122"^^xsd:double;
     arch-vis:inOverlay <overlay/sticker-book>;
     arch-vis:style mv1b3d942b:node-fun-flakes-style;
     arch-vis:view mv:feedback.
@@ -3971,7 +4126,7 @@ mv1b3d942b:node-fun-mrs-claus a arch-vis:ContainerNode;
     arch-vis:bounds-h "242.0"^^xsd:double;
     arch-vis:bounds-w "200.0"^^xsd:double;
     arch-vis:bounds-x "1010"^^xsd:double;
-    arch-vis:bounds-y "150"^^xsd:double;
+    arch-vis:bounds-y "10"^^xsd:double;
     arch-vis:inOverlay <overlay/sticker-book>;
     arch-vis:style mv1b3d942b:node-fun-mrs-claus-style;
     arch-vis:view mv:feedback.
@@ -3984,8 +4139,8 @@ mv1b3d942b:node-fun-mrs-claus-style a arch-vis:Style;
 mv1b3d942b:node-fun-plush a arch-vis:ContainerNode;
     arch-vis:bounds-h "140.0"^^xsd:double;
     arch-vis:bounds-w "160.0"^^xsd:double;
-    arch-vis:bounds-x "600"^^xsd:double;
-    arch-vis:bounds-y "420"^^xsd:double;
+    arch-vis:bounds-x "815"^^xsd:double;
+    arch-vis:bounds-y "260"^^xsd:double;
     arch-vis:inOverlay <overlay/sticker-book>;
     arch-vis:style mv1b3d942b:node-fun-plush-style;
     arch-vis:view mv:feedback.
@@ -3998,8 +4153,8 @@ mv1b3d942b:node-fun-plush-style a arch-vis:Style;
 mv1b3d942b:node-fun-say-elf a arch-vis:LabelNode;
     arch-vis:bounds-h "56"^^xsd:double;
     arch-vis:bounds-w "210"^^xsd:double;
-    arch-vis:bounds-x "-230"^^xsd:double;
-    arch-vis:bounds-y "470"^^xsd:double;
+    arch-vis:bounds-x "-20"^^xsd:double;
+    arch-vis:bounds-y "495"^^xsd:double;
     arch-vis:inOverlay <overlay/sticker-book>;
     arch-vis:style mv1b3d942b:node-fun-say-elf-style;
     arch-vis:view mv:feedback;
@@ -4011,7 +4166,7 @@ mv1b3d942b:node-fun-say-mrs a arch-vis:LabelNode;
     arch-vis:bounds-h "64"^^xsd:double;
     arch-vis:bounds-w "250"^^xsd:double;
     arch-vis:bounds-x "1000"^^xsd:double;
-    arch-vis:bounds-y "60"^^xsd:double;
+    arch-vis:bounds-y "-80"^^xsd:double;
     arch-vis:inOverlay <overlay/sticker-book>;
     arch-vis:style mv1b3d942b:node-fun-say-mrs-style;
     arch-vis:view mv:feedback;
@@ -4023,29 +4178,36 @@ mv1b3d942b:node-gift-bike a arch-vis:ArchNode;
     arch-vis:archElement me:gift-bike;
     arch-vis:bounds-h "60"^^xsd:double;
     arch-vis:bounds-w "150"^^xsd:double;
-    arch-vis:bounds-x "400"^^xsd:double;
-    arch-vis:bounds-y "170"^^xsd:double;
+    arch-vis:bounds-x "200"^^xsd:double;
+    arch-vis:bounds-y "300"^^xsd:double;
     arch-vis:view mv:feedback.
 mv1b3d942b:node-gift-dino a arch-vis:ArchNode;
     arch-vis:archElement me:gift-dino;
     arch-vis:bounds-h "60"^^xsd:double;
     arch-vis:bounds-w "150"^^xsd:double;
-    arch-vis:bounds-x "400"^^xsd:double;
+    arch-vis:bounds-x "600"^^xsd:double;
+    arch-vis:bounds-y "300"^^xsd:double;
+    arch-vis:view mv:feedback.
+mv1b3d942b:node-gift-plush a arch-vis:ArchNode;
+    arch-vis:archElement me:gift-plush;
+    arch-vis:bounds-h "60"^^xsd:double;
+    arch-vis:bounds-w "150"^^xsd:double;
+    arch-vis:bounds-x "1020"^^xsd:double;
     arch-vis:bounds-y "300"^^xsd:double;
     arch-vis:view mv:feedback.
 mv1b3d942b:node-goal-delight a arch-vis:ArchNode;
     arch-vis:archElement me:goal-delight;
     arch-vis:bounds-h "70"^^xsd:double;
     arch-vis:bounds-w "190"^^xsd:double;
-    arch-vis:bounds-x "180"^^xsd:double;
-    arch-vis:bounds-y "710"^^xsd:double;
+    arch-vis:bounds-x "580"^^xsd:double;
+    arch-vis:bounds-y "660"^^xsd:double;
     arch-vis:view mv:feedback.
 mv1b3d942b:node-leo a arch-vis:ArchNode;
     arch-vis:archElement me:leo;
     arch-vis:bounds-h "60"^^xsd:double;
     arch-vis:bounds-w "150"^^xsd:double;
-    arch-vis:bounds-x "0"^^xsd:double;
-    arch-vis:bounds-y "300"^^xsd:double;
+    arch-vis:bounds-x "400"^^xsd:double;
+    arch-vis:bounds-y "420"^^xsd:double;
     arch-vis:view mv:feedback.
 mv1b3d942b:node-lessons a arch-vis:ArchNode;
     arch-vis:archElement me:lessons;
@@ -4054,33 +4216,40 @@ mv1b3d942b:node-lessons a arch-vis:ArchNode;
     arch-vis:bounds-x "820"^^xsd:double;
     arch-vis:bounds-y "170"^^xsd:double;
     arch-vis:view mv:feedback.
+mv1b3d942b:node-mia a arch-vis:ArchNode;
+    arch-vis:archElement me:mia;
+    arch-vis:bounds-h "60"^^xsd:double;
+    arch-vis:bounds-w "150"^^xsd:double;
+    arch-vis:bounds-x "820"^^xsd:double;
+    arch-vis:bounds-y "420"^^xsd:double;
+    arch-vis:view mv:feedback.
 mv1b3d942b:node-mrs-claus a arch-vis:ArchNode;
     arch-vis:archElement me:mrs-claus;
     arch-vis:bounds-h "60"^^xsd:double;
     arch-vis:bounds-w "150"^^xsd:double;
-    arch-vis:bounds-x "600"^^xsd:double;
-    arch-vis:bounds-y "300"^^xsd:double;
+    arch-vis:bounds-x "400"^^xsd:double;
+    arch-vis:bounds-y "170"^^xsd:double;
     arch-vis:view mv:feedback.
 mv1b3d942b:node-note-emma a arch-vis:ArchNode;
     arch-vis:archElement me:note-emma;
     arch-vis:bounds-h "60"^^xsd:double;
     arch-vis:bounds-w "150"^^xsd:double;
-    arch-vis:bounds-x "200"^^xsd:double;
-    arch-vis:bounds-y "170"^^xsd:double;
+    arch-vis:bounds-x "0"^^xsd:double;
+    arch-vis:bounds-y "300"^^xsd:double;
     arch-vis:view mv:feedback.
 mv1b3d942b:node-note-leo a arch-vis:ArchNode;
     arch-vis:archElement me:note-leo;
     arch-vis:bounds-h "60"^^xsd:double;
     arch-vis:bounds-w "150"^^xsd:double;
-    arch-vis:bounds-x "200"^^xsd:double;
+    arch-vis:bounds-x "400"^^xsd:double;
     arch-vis:bounds-y "300"^^xsd:double;
     arch-vis:view mv:feedback.
 mv1b3d942b:node-out-emma a arch-vis:ArchNode;
     arch-vis:archElement me:out-emma;
     arch-vis:bounds-h "60"^^xsd:double;
     arch-vis:bounds-w "150"^^xsd:double;
-    arch-vis:bounds-x "0"^^xsd:double;
-    arch-vis:bounds-y "580"^^xsd:double;
+    arch-vis:bounds-x "200"^^xsd:double;
+    arch-vis:bounds-y "540"^^xsd:double;
     arch-vis:style mv1b3d942b:node-out-emma-style;
     arch-vis:view mv:feedback.
 mv1b3d942b:node-out-emma-label-expression a arch-vis:LabelExpression;
@@ -4092,8 +4261,8 @@ mv1b3d942b:node-out-leo a arch-vis:ArchNode;
     arch-vis:archElement me:out-leo;
     arch-vis:bounds-h "60"^^xsd:double;
     arch-vis:bounds-w "150"^^xsd:double;
-    arch-vis:bounds-x "200"^^xsd:double;
-    arch-vis:bounds-y "580"^^xsd:double;
+    arch-vis:bounds-x "600"^^xsd:double;
+    arch-vis:bounds-y "540"^^xsd:double;
     arch-vis:style mv1b3d942b:node-out-leo-style;
     arch-vis:view mv:feedback.
 mv1b3d942b:node-out-leo-label-expression a arch-vis:LabelExpression;
@@ -4105,8 +4274,8 @@ mv1b3d942b:node-out-mia a arch-vis:ArchNode;
     arch-vis:archElement me:out-mia;
     arch-vis:bounds-h "60"^^xsd:double;
     arch-vis:bounds-w "150"^^xsd:double;
-    arch-vis:bounds-x "400"^^xsd:double;
-    arch-vis:bounds-y "580"^^xsd:double;
+    arch-vis:bounds-x "1020"^^xsd:double;
+    arch-vis:bounds-y "540"^^xsd:double;
     arch-vis:style mv1b3d942b:node-out-mia-style;
     arch-vis:view mv:feedback.
 mv1b3d942b:node-out-mia-highlight-ac9b6363 a arch-vis:Style;
@@ -4142,8 +4311,8 @@ mv1b3d942b:node-p-review a arch-vis:ArchNode;
 mv1b3d942b:node-plush-lesson a arch-vis:LabelNode;
     arch-vis:bounds-h "70"^^xsd:double;
     arch-vis:bounds-w "290"^^xsd:double;
-    arch-vis:bounds-x "620"^^xsd:double;
-    arch-vis:bounds-y "700"^^xsd:double;
+    arch-vis:bounds-x "960"^^xsd:double;
+    arch-vis:bounds-y "665"^^xsd:double;
     arch-vis:inOverlay <overlay/mrs-claus-review>;
     arch-vis:style mv1b3d942b:node-plush-lesson-style;
     arch-vis:view mv:feedback;
@@ -4160,23 +4329,26 @@ mv1b3d942b:node-role-delight-reviewer a arch-vis:ArchNode;
 mv1b3d942b:node-wish-bike a arch-vis:ArchNode;
     arch-vis:archElement me:wish-bike;
     arch-vis:bounds-h "60"^^xsd:double;
-    arch-vis:bounds-w "150"^^xsd:double;
-    arch-vis:bounds-x "0"^^xsd:double;
-    arch-vis:bounds-y "450"^^xsd:double;
+    arch-vis:bounds-w "200"^^xsd:double;
+    arch-vis:bounds-x "175"^^xsd:double;
+    arch-vis:bounds-y "420"^^xsd:double;
     arch-vis:view mv:feedback.
 mv1b3d942b:node-wish-dino a arch-vis:ArchNode;
     arch-vis:archElement me:wish-dino;
     arch-vis:bounds-h "60"^^xsd:double;
-    arch-vis:bounds-w "150"^^xsd:double;
-    arch-vis:bounds-x "200"^^xsd:double;
-    arch-vis:bounds-y "450"^^xsd:double;
+    arch-vis:bounds-w "200"^^xsd:double;
+    arch-vis:bounds-x "575"^^xsd:double;
+    arch-vis:bounds-y "420"^^xsd:double;
+    arch-vis:style mv1b3d942b:node-wish-dino-style;
     arch-vis:view mv:feedback.
+mv1b3d942b:node-wish-dino-style a arch-vis:Style;
+    arch-vis:basedOn <styleset/north-pole-house-styles/style/magic>.
 mv1b3d942b:node-wish-unicorn a arch-vis:ArchNode;
     arch-vis:archElement me:wish-unicorn;
     arch-vis:bounds-h "60"^^xsd:double;
-    arch-vis:bounds-w "150"^^xsd:double;
-    arch-vis:bounds-x "400"^^xsd:double;
-    arch-vis:bounds-y "450"^^xsd:double;
+    arch-vis:bounds-w "200"^^xsd:double;
+    arch-vis:bounds-x "995"^^xsd:double;
+    arch-vis:bounds-y "420"^^xsd:double;
     arch-vis:style mv1b3d942b:node-wish-unicorn-style;
     arch-vis:view mv:feedback.
 mv1b3d942b:node-wish-unicorn-style a arch-vis:Style;

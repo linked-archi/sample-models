@@ -15,7 +15,7 @@
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "description": "A playful extension of ArchiMate 4.0 for the North Pole: gathering children's wishes, judging them against the Nice List, making gifts in the workshop, delivering them on Christmas Eve, and learning from the thank-you notes. An invented example for trying Metamodel Studio and la-gram.",
     "created": "2026-12-22",
-    "modified": "2026-12-25",
+    "modified": "2026-12-29",
     "priorVersion": "",
     "frameworkLabel": "",
     "scopeNote": "",
@@ -691,8 +691,11 @@
       "domain": [
         "Chimney"
       ],
-      "datatype": "xsd:boolean",
-      "values": [],
+      "datatype": "xsd:string",
+      "values": [
+        "yes",
+        "no"
+      ],
       "required": false,
       "multiple": false,
       "deprecated": false
@@ -1162,6 +1165,8 @@
         "am4:WriteAccess",
         "am4:Assignment",
         "am4:Association",
+        "Wishing",
+        "Fulfilment",
         "Gratitude",
         "am4:ReadAccess",
         "am4:Realization"

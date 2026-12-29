@@ -28,7 +28,7 @@
 	dct:publisher "Kalin Maldzhanski"@en ;
 	dct:license <https://creativecommons.org/licenses/by/4.0/> ;
 	dct:created "2026-12-22"^^xsd:date ;
-	dct:modified "2026-12-25"^^xsd:date ;
+	dct:modified "2026-12-29"^^xsd:date ;
 	bibo:status "draft" ;
 	owl:versionIRI <https://example.org/north-pole/santa-ops/metamodel/0.1.0#> ;
 	owl:versionInfo "0.1.0"@en .
