@@ -7,7 +7,7 @@ name in it is invented; the IRIs are under `example.org`.
 | File | What it is | Open it in |
 | --- | --- | --- |
 | `santa-ops.studio.json` | **Santa Operations**, the metamodel: an extension of ArchiMate 4.0, as a Metamodel Studio project | Metamodel Studio |
-| `santa-workshop.trig` | the model: 92 elements, 132 relationships, 5 diagrams, styles, presentations, 3 annotation overlays | la-gram |
+| `santa-workshop.trig` | the model: 96 elements, 137 relationships, 5 diagrams, styles, presentations, 3 annotation overlays | la-gram |
 | `metamodel/` | the metamodel's six Turtle documents, generated from the project by Metamodel Studio | la-gram, *Upload* |
 
 ## Open it
@@ -81,9 +81,16 @@ Operations Lead, Chief Delight Officer.
 
 The model follows ArchiMate 4.0's layering: an actor, a crew or a system is assigned to a role, and the
 role to a process. Every process has a role that performs it. Every application has an owner: an elf
-crew, or Mrs. Claus for the Ledger. All 132 relationships are permitted by ArchiMate 4.0's tables or the
+crew, or Mrs. Claus for the Ledger. All 137 relationships are permitted by ArchiMate 4.0's tables or the
 Santa rules, and la-gram's validation reports no violation and no warning from version 0.7.0 on. Version
 0.6.0 warns that three applications have no owner, because it does not count a crew as one.
+
+The *Validation* tab lists four informations: each of the four applications *does not expose any service*.
+That is not a fault. The model shows who works with an application, and leaves its services out to keep the
+diagrams small.
+
+Three children get what they wished for, or something close to it. Max is on the list as *naughty*, with a
+letter and a wish in diagram 1 and no gift in the other diagrams.
 
 Eleven relationships are in the model but drawn in no diagram, to keep the diagrams readable: the five
 realizations of a value-stream stage by a process, the Wish evaluator's assignments to the two steps
@@ -107,7 +114,8 @@ the workshop, the workshop inside the North Pole.
 
 ### Annotations
 
-Three overlays, switched on and off together with *Annotations* on the canvas toolbar, and chosen in *Draw in*:
+Three overlays, switched on and off with *Annotations* on the canvas toolbar, and chosen in *Draw in*. From
+version 0.7.0 on, ▾ beside the switch shows and hides each of them:
 
 - **Mrs. Claus review, 20 Dec**: Leo's "mostly nice" verdict highlighted with a note; the unicorn's
   "rules out" line in red; the Robot lab over capacity; the plush's 4 out of 5.
