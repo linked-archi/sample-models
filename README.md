@@ -5,7 +5,8 @@ Architecture models in [Linked.Archi](https://meta.linked.archi/) RDF, for tryin
 ## One language each
 
 Small, invented models, each in one modelling language, all but the payment platform with views. Every name,
-organisation and address in them is made up; the IRIs are under `example.org`.
+organisation and address in them is made up; the IRIs are under `example.org`, those of NordFreight Ferries under
+`https://meta.linked.archi/examples/`.
 
 | Model | Language | RDF | Base IRI | Made from |
 | --- | --- | --- | --- | --- |
@@ -13,6 +14,7 @@ organisation and address in them is made up; the IRIs are under `example.org`.
 | [Payment platform](archimate3/payment-platform/) | ArchiMate 3.2 | `payment-platform.trig` | `https://example.org/la/` | `payment-platform.xml`, ArchiMate Exchange Format |
 | [Order domain](bpmn/order-domain/) | BPMN 2.0 | `order-domain.trig` | `https://example.org/la/` | two BPMN processes, one view each |
 | [Shop](uml/shop/) | UML | `shop.trig` | `https://example.org/la/` | three PlantUML diagrams sharing their classes |
+| [NordFreight Ferries](togaf/nordfreight-ferries/) | TOGAF 10 | `nordfreight-ferries.ttl` | `https://meta.linked.archi/examples/togaf-ferries/` | written as RDF; the same model as in the examples on meta.linked.archi |
 
 The RDF files are what the tools read. The files beside them are the inputs a Linked.Archi converter made them
 from: the source diagrams, `diagram-index.yaml`, which collects a model's diagrams as its views, and
@@ -58,5 +60,5 @@ docker run --rm -v "$PWD:/work" -w /work ghcr.io/linked-archi/rdf2docs \
   rdf2docs generate --input acme-shop.ttl --output-dir site --base https://example.org/acme/shop/
 ```
 
-Open `site/html/index.html`. rdf2docs' `playground/run-sample.sh` does the same for every model here, and
-[its demo](https://linked-archi.github.io/rdf2docs/) shows the result.
+Open `site/html/index.html`. rdf2docs' `playground/run-sample.sh` does the same for the models that its
+`samples.txt` lists, and [its demo](https://linked-archi.github.io/rdf2docs/) shows the result.
