@@ -145,7 +145,7 @@ m:model a arch:Model;
     arch-vis:usesStyleSet <styleset/north-pole-house-styles>;
     arch:modelConformsToMetamodel am4mm:ArchiMate4, santamm:SantaOps;
     dcterms:created "2026-12-22T17:00:00.000Z"^^xsd:dateTime;
-    dcterms:modified "2026-12-29T09:00:00.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-30T22:34:00.000Z"^^xsd:dateTime;
     skos:definition "A playful sample: how the North Pole gathers children's wishes, evaluates them, makes gifts in the workshop, delivers them on Christmas Eve and learns from the thank-you notes. ArchiMate 4.0 with the Santa Operations extension, its styles, presentations and three annotation overlays. Every name in it is invented."@en;
     skos:prefLabel "Santa's Workshop: from wish to delight"@en;
     vann:preferredNamespacePrefix "m";
@@ -2155,6 +2155,7 @@ mg:views {
 <styleset/north-pole-house-styles/style/coal> a arch-vis:Style;
     arch-vis:fillColor "#37474f";
     arch-vis:fontColor "#ffffff";
+    arch-vis:iconColor "#ffffff";
     arch-vis:inStyleSet <styleset/north-pole-house-styles>;
     arch-vis:lineColor "#000000";
     skos:definition "Not going to happen this year."@en;
