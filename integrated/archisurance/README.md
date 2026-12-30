@@ -24,10 +24,11 @@ the one in `upstream/`, with an `@id` property on every named element, which giv
 
 ## The ArchiMate part
 
-Converted again on 2026-12-15 by the Linked.Archi ArchiMate converter's release 1.4.0 (`archimate2linkedarchi`
-1.4.0), which writes the identifiers the file gives as `dcterms:identifier`, each name in its language, a
+Converted again on 2026-12-30 by the Linked.Archi ArchiMate converter's release 1.5.0 (`archimate2linkedarchi`
+1.5.0), which writes the identifiers the file gives as `dcterms:identifier`, each name in its language, a
 connection's ends where the file gives them, the exchange file's notes as notes and its references to views as
-references, with their text:
+references, with their text. Release 1.5.0 also keeps folders that have no name. The file has six of them, so the
+190 elements and 382 relationships in those folders are now in a folder of the graph too. The command:
 
 ```bash
 java -jar archimate2linkedarchi.jar convert --input archisurance.xml --output archimate.trig:TRIG \
