@@ -82,8 +82,7 @@ Operations Lead, Chief Delight Officer.
 The model follows ArchiMate 4.0's layering: an actor, a crew or a system is assigned to a role, and the
 role to a process. Every process has a role that performs it. Every application has an owner: an elf
 crew, or Mrs. Claus for the Ledger. All 137 relationships are permitted by ArchiMate 4.0's tables or the
-Santa rules, and la-gram's validation reports no violation and no warning from version 0.7.0 on. Version
-0.6.0 warns that three applications have no owner, because it does not count a crew as one.
+Santa rules, and la-gram's validation reports no violation and no warning from version 0.7.0 on.
 
 The *Validation* tab lists four informations: each of the four applications *does not expose any service*.
 That is not a fault. The model shows who works with an application, and leaves its services out to keep the
